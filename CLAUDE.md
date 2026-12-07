@@ -18,6 +18,8 @@ en Wix. WhatsApp +34 672 856 915. Redes @plutonlab.es (Instagram, TikTok, Facebo
   vigia-competencia-pluton, critico-tienda-pluton.
 
 ## Reglas
+- Copias: la carpeta tiene historial de versiones (git, solo local). Tras cada cambio terminado, guardar copia
+  con `git add -A` y `git commit` con un mensaje en español que diga qué cambió. No subirlo a internet sin OK de Juan.
 - Comprobar en navegador real antes de afirmar que algo falla o funciona.
 - Nada de marcas ajenas (One Piece, Disney, Grinch, Flork…).
 - Los productos personalizados no tienen derecho de desistimiento (art. 103.c TRLGDCU), pero sí garantía
