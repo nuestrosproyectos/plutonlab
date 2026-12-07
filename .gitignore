@@ -8,3 +8,6 @@ __pycache__/
 node_modules/
 .env
 .env.*
+
+# Copia para mirar en localhost: lleva la dirección de la tienda de prueba, NO se sube
+copia-local/
