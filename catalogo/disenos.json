@@ -1,0 +1,1044 @@
+{
+  "version": 1,
+  "fecha": "2026-12-07",
+  "disenos": [
+    {
+      "id": "rock-con-lazo-rosa",
+      "nombre": "Rock con lazo rosa",
+      "de_donde_sale": "/product-page/rock-con-lazo-rosa-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_531f0117998345019638431277b824e5~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n10-reno-rockero-infantil",
+      "nombre": "N10 Reno rockero · Infantil",
+      "de_donde_sale": "/product-page/n10-reno-rockero-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_643aaf2fdef74d92bd5b1f086e0e6de2~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-mascota",
+      "nombre": "Calcetines Mascota",
+      "de_donde_sale": "/product-page/calcetines-mascota",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_48824146e5bf4b228abb33cf320f5a20~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n06-pinguino-de-nieve-infantil",
+      "nombre": "N06 Pingüino de nieve · Infantil",
+      "de_donde_sale": "/product-page/n06-pingüino-de-nieve-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_5b23e166405945e091a3b060e3d9610c~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n07-capibara-noel-infantil",
+      "nombre": "N07 Capibara Noel · Infantil",
+      "de_donde_sale": "/product-page/n07-capibara-noel-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_1057aaacfd9c424c9062e693578b5774~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "auriculares-coloridos",
+      "nombre": "Auriculares coloridos",
+      "de_donde_sale": "/product-page/auriculares-coloridos-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_9ce675cab3ad456ca10e013f630087cb~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "silueta-anime",
+      "nombre": "Silueta anime",
+      "de_donde_sale": "/product-page/silueta-anime-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_8980cc5453c747aea178099ef82ece7f~mv2.webp",
+      "sirve_para": [
+        "camiseta-nino",
+        "taza-325"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a07-santa-sin-frenos-adulto",
+      "nombre": "A07 Santa sin frenos · Adulto",
+      "de_donde_sale": "/product-page/a07-santa-sin-frenos-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_0f770bc44525430daec91e4d110b6c0c~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a06-vaca-navidena-adulto",
+      "nombre": "A06 Vaca navideña · Adulto",
+      "de_donde_sale": "/product-page/a06-vaca-navideña-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_d8bf0d937ae041879992c5cf4efd6f9d~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n03-gatito-de-nochebuena-infantil",
+      "nombre": "N03 Gatito de Nochebuena · Infantil",
+      "de_donde_sale": "/product-page/n03-gatito-de-nochebuena-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_1d5e1f48ad73481282d604d109c8fa0e~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "chica-entre-libros",
+      "nombre": "Chica entre libros",
+      "de_donde_sale": "/product-page/chica-entre-libros-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_9fad9e8c4019467b9bd53eb5483c1873~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "dragon-gamer",
+      "nombre": "Dragón gamer",
+      "de_donde_sale": "/product-page/dragón-gamer-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_6d24a616667e4685bcdb9c6bf2f83a95~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-cuchara",
+      "nombre": "Taza cuchara",
+      "de_donde_sale": "/product-page/taza-cuchara",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_91c36340c1df416b856e7e0502a04265~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-gym",
+      "nombre": "Calcetines Gym",
+      "de_donde_sale": "/product-page/calcetines-gym",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_9b2c1b3e9e0e4d1cab696d3759339aaf~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-3d-ovejillas-musicales",
+      "nombre": "Taza 3D Ovejillas musicales",
+      "de_donde_sale": "/product-page/taza-3d-ovejillas-musicales",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_1b5d719d84974074a30c758e56369aa4~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "botella-acero-inox-musical",
+      "nombre": "Botella Acero Inox Musical",
+      "de_donde_sale": "/product-page/botella-acero-inox-musical",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_dac2ee335512406285b704006a6c70f2~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-calavera-rosa",
+      "nombre": "Calcetines calavera rosa",
+      "de_donde_sale": "/product-page/calcetines-calavera-rosa",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_0ff2e9e8a77e4806b5712074d50d0ab0~mv2.jpg",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n08-conejito-de-chocolate-infantil",
+      "nombre": "N08 Conejito de chocolate · Infantil",
+      "de_donde_sale": "/product-page/n08-conejito-de-chocolate-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_f6ed4b738c3a4ecb9323f204bd212f99~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a01-gato-de-navidad-adulto",
+      "nombre": "A01 Gato de Navidad · Adulto",
+      "de_donde_sale": "/product-page/a01-gato-de-navidad-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_bdadd245b5de4821b0927ae32b68a7f0~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "gatos-y-gaming",
+      "nombre": "Gatos y gaming",
+      "de_donde_sale": "/product-page/gatos-y-gaming-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_d3560697aa264c1b9dc21b2851e83955~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-diseno-dinosaurios",
+      "nombre": "Calcetines diseño dinosaurios",
+      "de_donde_sale": "/product-page/calcetines-diseño-08-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_a2634105699e433ebbd1a0f63d49dcf9~mv2.jpg",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "read-lift-repeat",
+      "nombre": "Read Lift Repeat",
+      "de_donde_sale": "/product-page/read-lift-repeat-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_290cc42fcb674507b3fe4e23ad1b8fe9~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "mando-arcoiris",
+      "nombre": "Mando arcoíris",
+      "de_donde_sale": "/product-page/mando-arcoíris-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_58324a022b394ca5a421f8932464dcca~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-ceramica-premium-universo",
+      "nombre": "Taza cerámica premium (universo)",
+      "de_donde_sale": "/product-page/taza-cerámica-premium",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_45f4c2233781496f8869a08518ceb75f~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "freedom-rocks",
+      "nombre": "Freedom Rocks",
+      "de_donde_sale": "/product-page/freedom-rocks-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_65dafde9ccd54cc7a6e98db4d13ad0f6~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "menique-prometido",
+      "nombre": "Meñique prometido",
+      "de_donde_sale": "/product-page/meñique-prometido-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_64cbd8a2c5f740faab309e1a778776d4~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n05-unicornio-de-navidad-infantil",
+      "nombre": "N05 Unicornio de Navidad · Infantil",
+      "de_donde_sale": "/product-page/n05-unicornio-de-navidad-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_ce2329fe160145d1ba71fc47374b4159~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-pareja-animada",
+      "nombre": "Calcetines pareja animada",
+      "de_donde_sale": "/product-page/calcetines-pareja-animada",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_c3a1f871ba0444409ac7c9b9da50920d~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "modo-relax",
+      "nombre": "Modo Relax",
+      "de_donde_sale": "/product-page/modo-relax-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_11a2264b2c9d489b81f6f7bd59ea30a1~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "esqueleto-gamer",
+      "nombre": "Esqueleto gamer",
+      "de_donde_sale": "/product-page/esqueleto-gamer-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_b1781213f5894957ac48ac54a11f8854~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-diseno-cool",
+      "nombre": "Calcetines diseño cool",
+      "de_donde_sale": "/product-page/calcetines-diseño-06-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_11ecdd5a236447b4b29d820a7720e5ef~mv2.jpg",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-dino",
+      "nombre": "Calcetines dino",
+      "de_donde_sale": "/product-page/calcetines-diseño-07-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_e34df9e745e44b8f83f67e6b8d940190~mv2.jpg",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "rock-n-roll-cat",
+      "nombre": "Rock N Roll Cat",
+      "de_donde_sale": "/product-page/rock-n-roll-cat-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_e65a3a1679b44b1cbc89e3c663112b3b~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-brown-sugar",
+      "nombre": "Taza Brown Sugar",
+      "de_donde_sale": "/product-page/taza-brown-sugar",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_c5f30ee184ff420699c6089b27128a74~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "rock-neon",
+      "nombre": "Rock neón",
+      "de_donde_sale": "/product-page/rock-neón",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_b14db034f0d44afd89dc62992541cd95~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "stay-wild-moon-child",
+      "nombre": "Stay Wild Moon Child",
+      "de_donde_sale": "/product-page/stay-wild-moon-child-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_571a1080bde24306831a5dc1c7062b7e~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-de-perritos-y-corazones",
+      "nombre": "Taza de perritos y corazones",
+      "de_donde_sale": "/product-page/taza-de-perritos-y-corazones",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_5b80e49877c740028b6818559e1e412b~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-frase-motivadora",
+      "nombre": "Taza frase motivadora",
+      "de_donde_sale": "/product-page/taza-frase-motivadora",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_17ef362b435f44b582f5be57f017fb23~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a10-zorro-de-invierno-adulto",
+      "nombre": "A10 Zorro de invierno · Adulto",
+      "de_donde_sale": "/product-page/a10-zorro-de-invierno-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_8aa30423dfd64c74a2b4beabc7099045~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "love-gamer",
+      "nombre": "LOVE gamer",
+      "de_donde_sale": "/product-page/love-gamer",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_5567d75783ff45c383a544ae6344a2a9~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n04-dino-navidad-infantil",
+      "nombre": "N04 Dino Navidad · Infantil",
+      "de_donde_sale": "/product-page/n04-dino-navidad-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_4fce6369a57245a3ad1ad1e916b8aa67~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "gato-y-cafe",
+      "nombre": "Gato y café",
+      "de_donde_sale": "/product-page/gato-y-café-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_a0d244b454774b0190ddf6edc5c0a555~mv2.jpg",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-3d-pajarillos",
+      "nombre": "Taza 3D Pajarillos",
+      "de_donde_sale": "/product-page/taza-3d-pajarillos",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_4714aeaba7c94703ae362404a0cc7312~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "gato-lunar",
+      "nombre": "Gato lunar",
+      "de_donde_sale": "/product-page/gato-lunar-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_8013ea9ed252478cbae1d8950fda8baf~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "botella-acero-inox-personalizada",
+      "nombre": "Botella acero inox personalizada",
+      "de_donde_sale": "/product-page/botella-acero-inox-personalizada",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_0bf4bcf8156f48e194b5b715dd953cb2~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-pop-art-psicodelicos",
+      "nombre": "Calcetines pop art psicodélicos",
+      "de_donde_sale": "/product-page/calcetines-pop-art-psicodélicos",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_81e60462db6c42ecb438db0714e4a816~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-3d-love",
+      "nombre": "Taza 3D Love",
+      "de_donde_sale": "/product-page/taza-3d-love",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_a3d027c2ea5f46edacf6596071b485ab~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-florales",
+      "nombre": "Calcetines florales",
+      "de_donde_sale": "/product-page/calcetines-florales",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_efbdefd1b1ac416cb270f8bc177fe77d~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "avion-entre-flores",
+      "nombre": "Avión entre flores",
+      "de_donde_sale": "/product-page/avión-entre-flores-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_0bc7d96d31d8496b9304e89482c622a2~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-dinosaurio-divertido",
+      "nombre": "Calcetines dinosaurio divertido",
+      "de_donde_sale": "/product-page/calcetines-dinosaurio-divertido",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_dddb52eeb0994771a2b347ddf9cc92a9~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "anime-colorido",
+      "nombre": "Anime colorido",
+      "de_donde_sale": "/product-page/anime-colorido-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_1ea8d34c5c334fa593632d7bffa2fb68~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a09-navidad-rebelde-adulto",
+      "nombre": "A09 Navidad rebelde · Adulto",
+      "de_donde_sale": "/product-page/a09-navidad-rebelde-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_f2526449705a496690c74149cb624725~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-cumpleanos",
+      "nombre": "Taza cumpleaños",
+      "de_donde_sale": "/product-page/taza-cumpleaños",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_94ba145874b5408d80b760cc7e149cb8~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "pareja-nupcial",
+      "nombre": "Pareja nupcial",
+      "de_donde_sale": "/product-page/pareja-nupcial-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_79563f07616146b6b9df383342238f78~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "anime-bate-y-neon",
+      "nombre": "Anime bate y neón",
+      "de_donde_sale": "/product-page/anime-bate-y-neón-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_973913a01c184bf38d3672352234a908~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a08-galleta-baterista-adulto",
+      "nombre": "A08 Galleta baterista · Adulto",
+      "de_donde_sale": "/product-page/a08-galleta-baterista-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_f0498dc8552942b7a014f32d6c09e7b9~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a05-salchicha-de-luces-adulto",
+      "nombre": "A05 Salchicha de luces · Adulto",
+      "de_donde_sale": "/product-page/a05-salchicha-de-luces-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_c05b1dba360749eabed45e1faa845303~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "gato-rockero-sarcastico",
+      "nombre": "Gato rockero sarcástico",
+      "de_donde_sale": "/product-page/gato-rockero-sarcástico-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_cbb2ea6fd85b4592986ba4c92821a5c6~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-cara-divertida-funny-face-mug",
+      "nombre": "Taza cara divertida (Funny Face Mug)",
+      "de_donde_sale": "/product-page/funny-face-mug",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_da0fff9169f344218da021a0d6f68946~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "samurai-lunar",
+      "nombre": "Samurái lunar",
+      "de_donde_sale": "/product-page/samurái-lunar-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_dd9aa4196a23440ca8a7689892959b5e~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n01-reno-de-invierno-infantil",
+      "nombre": "N01 Reno de invierno · Infantil",
+      "de_donde_sale": "/product-page/n01-reno-de-invierno-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_ba20489183b14c36bfb42b293ac6b30d~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a04-rock-hasta-navidad-adulto",
+      "nombre": "A04 Rock hasta Navidad · Adulto",
+      "de_donde_sale": "/product-page/a04-rock-hasta-navidad-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_621255937e9141219ce10ab01a314497~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "botella-acero-inox-tu-nombre",
+      "nombre": "Botella acero inox «Tu nombre»",
+      "de_donde_sale": "/product-page/botella-acero-inox-tu-nombre",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_7c7a505b56df4281a66c19af1aa665b4~mv2.png",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "n02-corgi-de-regalo-infantil",
+      "nombre": "N02 Corgi de regalo · Infantil",
+      "de_donde_sale": "/product-page/n02-corgi-de-regalo-infantil",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_4e15344c8fac410e9d4eb62eca794387~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "botella-acero-inox-beach-hair",
+      "nombre": "Botella acero inox Beach Hair",
+      "de_donde_sale": "/product-page/botella-acero-inox-beach-hair",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_077ec8c08d94449498dd108db4c73ce1~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-graciosos",
+      "nombre": "Calcetines graciosos",
+      "de_donde_sale": "/product-page/calcetines-graciosos",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_d198e55beb45403ca9d3fe2b77a7fd2d~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "love-gamer-neon",
+      "nombre": "LOVE gamer neón",
+      "de_donde_sale": "/product-page/love-gamer-neón",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_5567d75783ff45c383a544ae6344a2a9~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "calcetines-planetarios",
+      "nombre": "Calcetines planetarios",
+      "de_donde_sale": "/product-page/calcetines-planetarios",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_09c48d5ca13b4569b6a0fad8b660b021~mv2.png",
+      "sirve_para": [
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-con-mi-nombre-y-algo-mas",
+      "nombre": "Taza con mi nombre y algo más",
+      "de_donde_sale": "/product-page/taza-con-mi-nombre-y-algo-más",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_97fe22bb954b4aa2a292498b97fdd8cd~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "primer-plano-de-perro",
+      "nombre": "Primer plano de perro",
+      "de_donde_sale": "/product-page/primer-plano-de-perro-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_6ea99e024d03437cb0ac130bc9408813~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "no-sabia-que-ponerme",
+      "nombre": "No sabía qué ponerme",
+      "de_donde_sale": "/product-page/no-sabía-qué-ponerme-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_d5b87993c0ba45b6a069b0d484865833~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "a03-santa-rock-adulto",
+      "nombre": "A03 Santa Rock · Adulto",
+      "de_donde_sale": "/product-page/a03-santa-rock-adulto",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_b27b21eb7b954dad9845da04700dbb2e~mv2.png",
+      "sirve_para": [
+        "camiseta-adulto",
+        "camiseta-nino",
+        "taza-325",
+        "calcetin"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-para-la-mejor-abuela",
+      "nombre": "Taza para la mejor abuela",
+      "de_donde_sale": "/product-page/taza-vibrante-para-la-mejor-abuela",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_0332eec182a04dc0b1f669c6b9646c67~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-san-valentin",
+      "nombre": "Taza San Valentín",
+      "de_donde_sale": "/product-page/taza-san-valentin",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_54a5ccde777046f58e121399ea9b3a83~mv2.png",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-to-school",
+      "nombre": "Taza To School",
+      "de_donde_sale": "/product-page/taza-to-school",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_940cf4478fa2407d892c98a8d0da8b97~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-recuerdo-de-nuestra-boda",
+      "nombre": "Taza recuerdo de nuestra boda",
+      "de_donde_sale": "/product-page/taza-recuerdo-nuestra-boda",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_c6880ed9669c4221b5d296c16c718947~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "taza-hojas-de-otono",
+      "nombre": "Taza hojas de otoño",
+      "de_donde_sale": "/product-page/taza-hojas-otoño",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_39e4c1272ca441eca687b8bd9c36efdb~mv2.jpg",
+      "sirve_para": [
+        "taza-325",
+        "botella-acero"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    },
+    {
+      "id": "teclado-arcoiris",
+      "nombre": "Teclado arcoíris",
+      "de_donde_sale": "/product-page/teclado-arcoíris-1",
+      "imagen_actual": "https://static.wixstatic.com/media/b2cbaf_5714a0b263314c5790c0c261245b2ce5~mv2.webp",
+      "sirve_para": [
+        "camiseta-adulto",
+        "calcetin",
+        "taza-325",
+        "cojin-40"
+      ],
+      "archivo_original": null,
+      "nota": "falta el archivo del diseño sin la prenda (PNG con fondo transparente) — pedírselo a Juan"
+    }
+  ]
+}

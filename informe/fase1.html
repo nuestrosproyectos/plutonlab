@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plutón Lab · Fase 1 · Elige portada</title>
+<style>
+:root{--bg:#121212;--card:#1c1c1c;--line:#2e2e2e;--ink:#f4f1ea;--mute:#a9a49a;--gold:#d4af37}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:6px 0 10px;letter-spacing:-.02em}
+h2{font-size:24px;margin:0 0 4px}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600}
+.lead{color:var(--mute);max-width:66ch;margin:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px;margin-top:26px}
+.op{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.op.rec{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#000;font-weight:800;margin-right:8px}
+.phone{width:100%;max-width:280px;margin:0 auto;border:8px solid #000;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.phone img{display:block;width:100%}
+.long{max-height:520px;overflow-y:auto;border-radius:12px;border:1px solid var(--line)}
+.long img{display:block;width:100%}
+.desk img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.sw{display:flex;gap:6px}.sw i{width:26px;height:26px;border-radius:6px;border:1px solid #444}
+ul{margin:0;padding-left:18px} li{margin:3px 0}
+.m{font-size:14px;color:var(--mute)}
+.badge{font-size:12px;background:var(--gold);color:#000;border-radius:99px;padding:2px 10px;font-weight:700;margin-left:6px;vertical-align:middle}
+a.ver{display:inline-block;text-align:center;background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:10px;padding:8px 12px;text-decoration:none;font-weight:600}
+.note{background:#1a1710;border:1px solid #4a3d12;border-radius:14px;padding:14px 18px;margin-top:26px}
+details{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body><div class="w">
+<div class="eyebrow">Fase 1 · Tres caminos para la portada · 7 de diciembre de 2026</div>
+<h1>Elige cómo quieres que se vea Plutón Lab</h1>
+<p class="lead" style="margin-bottom:10px"><b style="color:var(--gold)">Nuevo:</b> las tres tienen ya efecto wow nada más entrar y el catálogo real de Plutón Lab (68 productos en 5 pestañas, camisetas con sus 8 colores), comprobado en móvil y ordenador.</p>
+<p class="lead">Las tres son portadas de muestra hechas con tus fotos reales, comprobadas en Chrome en móvil y ordenador, sin errores. Las tres enseñan en la primera pantalla del móvil el calcetín, el precio y el botón «Sube tu foto». Lo que cambia es el estilo y el momento «boca abierta» al bajar.</p>
+
+<div class="cols">
+
+<div class="op">
+  <h2><span class="num">1</span>Taller dorado</h2>
+  <div class="sw"><i style="background:#121212"></i><i style="background:#D4AF37"></i><i style="background:#F5EBD8"></i></div>
+  <p class="m">Tu negro y dorado de siempre, más elegante. Al entrar, una línea de calor dorada «estampa» las caras en el calcetín. Al bajar, la foto del cliente entra en la plancha y sale estampada en el calcetín, luego en la taza y en la camiseta.</p>
+  <p class="m" style="margin:0"><b>Nada más entrar</b> (se repite solo):</p><div class="phone"><img src="img/f1/1-entrada.gif" alt="Entrada animada de la portada 1 en el móvil"></div><p class="m" style="margin:0"><b>El catálogo real</b>, con las camisetas en sus colores:</p><div class="phone"><img src="img/f1/1-catalogo.jpg" alt="Catálogo de la portada 1 en el móvil"></div>
+  
+  <div class="desk"><img src="img/f1/1-ordenador.jpg" alt="Portada 1 en ordenador"></div>
+  <ul class="m"><li><b>Lo mejor:</b> el probador: subes tu foto y la ves en las caras del calcetín, la taza y la camiseta.</li>
+  <li><b>Velocidad:</b> lo principal sale en 1,2 s con 4G lento · 434 KB · 14 archivos (límite: 2,5 s, 2 MB y 70).</li>
+  <li><b>Para quién:</b> quien ya te conoce; mantiene la marca tal cual.</li></ul>
+  <a class="ver" href="http://localhost:8766/propuestas/1/index.html">Abrir la portada 1</a>
+</div>
+
+<div class="op rec">
+  <h2><span class="num">2</span>Abre la caja <span class="badge">La que recomiendo</span></h2>
+  <div class="sw"><i style="background:#FAF6EF"></i><i style="background:#1B1A17"></i><i style="background:#D4AF37"></i><i style="background:#D6453D"></i></div>
+  <p class="m">Clara, cálida, de regalo. Al entrar, el móvil lanza la foto a una caja con lazo, la caja se abre con confeti y salen los calcetines. Al bajar, un móvil sube la foto, la foto vuela, cae en una caja con lazo y la caja se abre con los calcetines dentro.</p>
+  <p class="m" style="margin:0"><b>Nada más entrar</b> (se repite solo):</p><div class="phone"><img src="img/f1/2-entrada.gif" alt="Entrada animada de la portada 2 en el móvil"></div><p class="m" style="margin:0"><b>El catálogo real</b>, con las camisetas en sus colores:</p><div class="phone"><img src="img/f1/2-catalogo.jpg" alt="Catálogo de la portada 2 en el móvil"></div>
+  
+  <div class="desk"><img src="img/f1/2-ordenador.jpg" alt="Portada 2 en ordenador"></div>
+  <ul class="m"><li><b>Lo mejor:</b> la calculadora «¿Llega?»: eliges la ocasión y te dice si llega a tiempo. En diciembre vende.</li>
+  <li><b>Velocidad:</b> 0,9 s con 4G lento · 299 KB · 12 archivos. La más ligera.</li>
+  <li><b>Para quién:</b> quien llega de TikTok buscando un regalo; abrir la caja es justo el vídeo que más se comparte.</li></ul>
+  <a class="ver" href="http://localhost:8766/propuestas/2/index.html">Abrir la portada 2</a>
+</div>
+
+<div class="op">
+  <h2><span class="num">3</span>Órbita</h2>
+  <div class="sw"><i style="background:#0E1430"></i><i style="background:#FF6B4A"></i><i style="background:#FFC844"></i></div>
+  <p class="m">Azul noche con estrellas: el «Plutón» del nombre. Al entrar, salto espacial y el planeta-calcetín llega desde lejos con sus lunas. Al bajar, tu foto es el planeta y los regalos se acercan girando a su alrededor.</p>
+  <p class="m" style="margin:0"><b>Nada más entrar</b> (se repite solo):</p><div class="phone"><img src="img/f1/3-entrada.gif" alt="Entrada animada de la portada 3 en el móvil"></div><p class="m" style="margin:0"><b>El catálogo real</b>, con las camisetas en sus colores:</p><div class="phone"><img src="img/f1/3-catalogo.jpg" alt="Catálogo de la portada 3 en el móvil"></div>
+  
+  <div class="desk"><img src="img/f1/3-ordenador.jpg" alt="Portada 3 en ordenador"></div>
+  <ul class="m"><li><b>Lo mejor:</b> «Monta tu pack»: tocas calcetín, taza y camiseta y ves lo que ahorras con la misma foto.</li>
+  <li><b>Velocidad:</b> 0,9 s con 4G lento · 368 KB · 15 archivos.</li>
+  <li><b>Para quién:</b> público joven y friki; la que más se diferencia, pero cambia los colores de la marca.</li></ul>
+  <a class="ver" href="http://localhost:8766/propuestas/3/index.html">Abrir la portada 3</a>
+</div>
+
+</div>
+
+<div class="note">
+  <b>Mi propuesta:</b> la <b>2 «Abre la caja»</b>, quedándonos con el <b>probador de foto de la 1</b> dentro de la ficha del calcetín, y con tu logo del gato y el dorado. Se puede mezclar: lo que elijas es el estilo, no un paquete cerrado.
+</div>
+
+<details>
+  <summary>Lo que es de relleno en las tres (lo confirmamos antes de publicar)</summary>
+  <ul>
+    <li>Precio del calcetín 12,95 €, envío gratis desde 35 €, «pide hoy y sale mañana», fecha límite de Reyes y precio de los packs: provisionales hasta que veas la tabla de precios y márgenes.</li>
+    <li>La foto de los calcetines con caras parece hecha con IA: hay que sustituirla por una foto real de un calcetín vuestro puesto en unos pies.</li>
+    <li>En la 1, los «180 °C · 45 s» de la plancha son de ejemplo: necesito tu temperatura y tiempo reales.</li>
+    <li>Ninguna lleva reseñas: solo el hueco para las reales cuando lleguen los primeros pedidos.</li>
+  </ul>
+</details>
+</div></body></html>

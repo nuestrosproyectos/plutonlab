@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plutón Lab · Fase 0 · Inventario</title>
+<style>
+:root{--bg:#121212;--card:#1c1c1c;--line:#2e2e2e;--ink:#f4f1ea;--mute:#a9a49a;--gold:#d4af37;--red:#ff6b4a;--ok:#5fd08a;--warn:#ffb347}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:6px 0 10px;letter-spacing:-.02em}
+h2{font-size:22px;margin:38px 0 12px}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600}
+.lead{color:var(--mute);max-width:62ch;margin:0}
+.top{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.top img{width:96px;height:96px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:24px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.k b{display:block;font-size:30px;line-height:1.1}
+.k span{color:var(--mute);font-size:14px}
+.k.gold b{color:var(--gold)} .k.red b{color:var(--red)} .k.ok b{color:var(--ok)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 8px;font-size:17px}
+ul{margin:0;padding-left:20px} li{margin:4px 0}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.sw i{width:46px;height:46px;border-radius:10px;border:1px solid #444;display:inline-block}
+.sw small{display:block;font-size:11px;color:var(--mute);text-align:center;margin-top:3px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.thumbs figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;position:relative}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;display:block;filter:saturate(.8)}
+.thumbs figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.78);color:#fff;font-size:11px;padding:3px 6px;line-height:1.25}
+.x{position:absolute;top:6px;right:6px;background:var(--red);color:#000;font-weight:800;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:13px}
+.decision{background:linear-gradient(135deg,#2a230c,#1c1c1c);border:1px solid var(--gold);border-radius:16px;padding:20px 22px;margin-top:34px}
+.decision h2{margin-top:0;color:var(--gold)}
+.tag{display:inline-block;font-size:12px;border-radius:99px;padding:2px 9px;border:1px solid var(--line);color:var(--mute)}
+details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body><div class="w">
+
+<div class="top">
+  <img src="img/logo.jpg" alt="Logo de Plutón Lab">
+  <div>
+    <div class="eyebrow">Fase 0 · Inventario · 7 de diciembre de 2026</div>
+    <h1>Ya sé todo lo que hay en la web.<br>No he tocado nada.</h1>
+    <p class="lead">112 productos contados uno a uno, sus precios, fotos y tallas. 17 se quedan fuera por llevar marcas ajenas. La tienda nueva se monta en Shopify, como decidiste.</p>
+  </div>
+</div>
+
+<div class="kpis">
+  <div class="k"><b>112</b><span>productos en la web hoy</span></div>
+  <div class="k ok"><b>69</b><span>pasan tal cual a la tienda nueva</span></div>
+  <div class="k red"><b>17</b><span>fuera por marcas ajenas</span></div>
+  <div class="k gold"><b>18</b><span>diseños de Navidad que hoy están como «productos a 0 €»</span></div>
+  <div class="k"><b>124</b><span>direcciones viejas a redirigir para no perder Google</span></div>
+</div>
+
+<h2>Lo que hay, por línea</h2>
+<div class="card">
+<table>
+<tr><th>Línea</th><th>Productos</th><th>Precio hoy</th></tr>
+<tr><td>Camisetas adulto</td><td>34</td><td>17,50 € (dos a 18 €) · tallas S-XL · 8 colores pastel</td></tr>
+<tr><td>Camisetas niño</td><td>3</td><td>15,50 € · de 2 a 12 años</td></tr>
+<tr><td>Tazas y botellas</td><td>29</td><td>10-15 € · botellas 13 €</td></tr>
+<tr><td>Calcetines</td><td>12</td><td>10 € (tres a 12,90 €)</td></tr>
+<tr><td>Hogar</td><td>8</td><td>llavero 8 € · alfombrilla 15 € · cuadro 18 € · portarretratos 25 € · cojín 28 € · caja 32 € · reloj 35 € · álbum 45 €</td></tr>
+<tr><td>Navidad</td><td>2 + 4 vacíos</td><td>camiseta adulta 19,90 € · infantil 16,90 € (con 20 diseños A01-A10 y N01-N10)</td></tr>
+</table>
+</div>
+
+<h2>Fuera de la tienda nueva: marcas ajenas</h2>
+<p class="lead" style="margin-bottom:12px">Comprobado mirando cada foto. Ni en catálogo ni «si lo pide el cliente»: el riesgo legal es de Plutón Lab.</p>
+<div class="thumbs">
+<figure><img src="img/3b72b4c7.jpg" alt=""><span class="x">✕</span><figcaption>Grinch Mode</figcaption></figure>
+<figure><img src="img/4d008dde.jpg" alt=""><span class="x">✕</span><figcaption>Mickey con corona</figcaption></figure>
+<figure><img src="img/ff2087ef.jpg" alt=""><span class="x">✕</span><figcaption>One Piece</figcaption></figure>
+<figure><img src="img/25140139.jpg" alt=""><span class="x">✕</span><figcaption>Las Supernenas</figcaption></figure>
+<figure><img src="img/2c39d8b2.jpg" alt=""><span class="x">✕</span><figcaption>Mario (Pixel gamer)</figcaption></figure>
+<figure><img src="img/b15e7540.jpg" alt=""><span class="x">✕</span><figcaption>Mario («Minimal montaña»)</figcaption></figure>
+<figure><img src="img/ef108beb.jpg" alt=""><span class="x">✕</span><figcaption>A02 (imita al Grinch)</figcaption></figure>
+<figure><img src="img/f1cc6286.jpg" alt=""><span class="x">✕</span><figcaption>N09 (imita al Grinch)</figcaption></figure>
+<figure><img src="img/91a72aca.jpg" alt=""><span class="x">✕</span><figcaption>Taza Flork</figcaption></figure>
+<figure><img src="img/33d4868c.jpg" alt=""><span class="x">✕</span><figcaption>Taza Mickey</figcaption></figure>
+<figure><img src="img/9071d839.jpg" alt=""><span class="x">✕</span><figcaption>Taza Minnie</figcaption></figure>
+<figure><img src="img/ce4c5d73.jpg" alt=""><span class="x">✕</span><figcaption>Osos Amorosos</figcaption></figure>
+<figure><img src="img/fb726461.jpg" alt=""><span class="x">✕</span><figcaption>The Beatles</figcaption></figure>
+<figure><img src="img/6d26ffbf.jpg" alt=""><span class="x">✕</span><figcaption>KISS</figcaption></figure>
+<figure><img src="img/6fba9656.jpg" alt=""><span class="x">✕</span><figcaption>Imita Coca-Cola</figcaption></figure>
+<figure><img src="img/ff5a93ec.jpg" alt=""><span class="x">✕</span><figcaption>Breaking Bad</figcaption></figure>
+<figure><img src="img/b8c9ad18.jpg" alt=""><span class="x">✕</span><figcaption>One Punch Man</figcaption></figure>
+</div>
+
+<h2>Lo nuevo que he encontrado (no estaba en la auditoría)</h2>
+<div class="grid2">
+  <div class="card"><h3>🔴 No hay ni una puerta de compra que funcione</h3><ul>
+    <li>Además de las fichas, las páginas de categoría de la tienda también dan «página no encontrada».</li>
+    <li>La página de Hogar está vacía: sus 8 productos solo salen en el carrusel del catálogo.</li>
+    <li>Ningún producto deja subir foto ni escribir frase: todo pasa por WhatsApp.</li></ul></div>
+  <div class="card"><h3>🟠 Fotos y nombres cambiados</h3><ul>
+    <li>«Gato lunar» enseña la camiseta «Stay Wild Moon Child».</li>
+    <li>«Minimal montaña» enseña una camiseta de Mario.</li>
+    <li>«LOVE gamer» y «LOVE gamer neón» son la misma foto a distinto precio.</li>
+    <li>Cojín, cuadro, caja, álbum y portarretratos se ven en blanco, sin diseño.</li></ul></div>
+  <div class="card"><h3>🟠 Las redes están por estrenar</h3><ul>
+    <li>Instagram: 3 seguidores y 0 publicaciones. TikTok: 0 vídeos.</li>
+    <li>Facebook y YouTube no se ven sin iniciar sesión.</li>
+    <li>Quiere decir que al principio el tráfico no vendrá solo de TikTok: habrá que empujarlo (contenido diario y algo de anuncios con packs).</li></ul></div>
+  <div class="card"><h3>🟡 Me faltan datos tuyos</h3><ul>
+    <li>Correo de contacto, dirección y nombre fiscal (los pide la ley en el aviso legal).</li>
+    <li>Precio del envío, envío gratis desde cuánto y hora de corte.</li>
+    <li>Logo en buena calidad sin fondo (hoy solo hay un JPG).</li>
+    <li>Te los pediré de uno en uno cuando hagan falta, no ahora.</li></ul></div>
+</div>
+
+<h2>La identidad que se conserva</h2>
+<div class="grid2">
+  <div class="card"><h3>Colores reales de la web</h3>
+    <div class="sw">
+      <div><i style="background:#121212"></i><small>#121212</small></div>
+      <div><i style="background:#1E1E1E"></i><small>#1E1E1E</small></div>
+      <div><i style="background:#D4AF37"></i><small>#D4AF37</small></div>
+      <div><i style="background:#F5EBD8"></i><small>crema</small></div>
+      <div><i style="background:#ACACAC"></i><small>#ACACAC</small></div>
+    </div>
+    <p style="color:var(--mute);margin:0">Negro casi puro y un solo dorado. Letra redondeada (Oktah Round; en Shopify, Nunito o similar).</p></div>
+  <div class="card"><h3>Cómo habla Plutón Lab</h3>
+    <ul><li>«Tu idea, hecha realidad»</li><li>«Crea regalos únicos con tus fotos y frases»</li><li>«Crea algo que sea muy tú»</li></ul>
+    <p style="color:var(--mute);margin:8px 0 0">De tú, cercano, frases cortas. Las 3 reseñas de la web (Laura M., Carlos R., Ana G.) no se pueden comprobar: no pasan a la tienda nueva.</p></div>
+</div>
+
+<div class="decision">
+  <h2>Plataforma: Shopify con tema a medida ✔</h2>
+  <p>Es lo que elegiste y lo confirmo: con este inventario es la opción buena. Lo que cuesta hoy, mirado en shopify.com/es/precios:</p>
+  <ul>
+    <li><b>Plan Basic: 24 €/mes</b> pagando el año (32 €/mes si pagas mes a mes). Ahora regalan 3 días y luego 3 meses a 1 €/mes.</li>
+    <li>Por cada venta con tarjeta: <b>2,1 % + 0,30 €</b> (en una taza de 13 €, unos 0,57 €).</li>
+    <li>Antes de que pagues nada, te enseño la tienda montada en una <b>vista previa gratuita</b>. Solo cuando des el visto bueno la guardas en tu cuenta y das de alta los cobros tú.</li>
+  </ul>
+  <p style="margin:12px 0 0"><span class="tag">Siguiente</span> Fase 1: tres direcciones creativas distintas, con captura en móvil y ordenador, para que elijas una.</p>
+</div>
+
+<details>
+  <summary>Detalle y archivos</summary>
+  <ul>
+    <li><code>catalogo/productos.csv</code> — los 112 productos con todo (se abre en Excel).</li>
+    <li><code>catalogo/redirecciones-301.csv</code> — cada dirección vieja y adónde irá.</li>
+    <li><code>catalogo/resumen-inventario.md</code> — este resumen en texto.</li>
+    <li><code>identidad/</code> — logos, 106 fotos de producto a máxima calidad y <code>identidad.md</code>.</li>
+    <li>Quedan 7 productos para que los decidas tú (4 de Navidad vacíos, uno sin foto, «Anime demonio rojo» y «Get In Loser»): te los preguntaré de uno en uno más adelante.</li>
+  </ul>
+</details>
+
+</div></body></html>

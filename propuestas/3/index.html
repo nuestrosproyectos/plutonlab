@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calcetines con tu cara y packs con foto | Plutón Lab</title>
+<meta name="description" content="Calcetines con tu cara, taza y camiseta con la misma foto. Impresos en nuestro taller. Desde 12,95 €. Envío gratis desde 35 €."><!-- PROVISIONAL: precio y umbral de envío pendientes de Juan -->
+<meta name="theme-color" content="#0E1430">
+<meta property="og:title" content="Tu cara en unos calcetines · Plutón Lab">
+<meta property="og:description" content="Sube una foto del móvil. La imprimimos en nuestro taller y le damos la vuelta a su día.">
+<meta property="og:image" content="img/hero-planeta.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" type="image/webp" href="img/gato.webp">
+<link rel="preload" as="image" href="img/hero-planeta.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-800.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-400-600.woff2" crossorigin>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url(fonts/bricolage-800.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:400 600;font-display:swap;src:url(fonts/manrope-400-600.woff2) format('woff2')}
+:root{--noche:#0E1430;--noche2:#090D22;--azul:#2BA3F0;--coral:#FF6B4A;--amar:#FFC844;--crema:#FFF4E0;--oro:#D4AF37;--c70:rgba(255,244,224,.74);--c40:rgba(255,244,224,.4);--c12:rgba(255,244,224,.12);--ease:cubic-bezier(.23,1,.32,1);--disp:'Bricolage Grotesque',system-ui,sans-serif;--cuerpo:Manrope,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;background:var(--noche);color:var(--crema);font:400 16px/1.5 var(--cuerpo);position:relative}
+img{display:block;max-width:100%}
+a{color:var(--azul)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,6vw,3.4rem);margin:.3rem 0 .8rem}
+p{text-wrap:pretty}
+.sobre{font:600 .72rem/1.2 var(--cuerpo);letter-spacing:.16em;text-transform:uppercase;color:var(--amar)}
+.coral{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.5rem;border-radius:999px;background:var(--coral);color:var(--noche);font:600 1.05rem/1 var(--cuerpo);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease);will-change:transform}
+.btn:hover{box-shadow:0 0 0 6px rgba(255,200,68,.25)}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.peq{min-height:40px;padding:.5rem 1rem;font-size:.9rem}
+.btn.fant{background:transparent;color:var(--crema);box-shadow:inset 0 0 0 1.5px var(--c40)}
+.btn.fant:hover{box-shadow:inset 0 0 0 1.5px var(--azul)}
+.cont{width:min(100% - 2.5rem,1180px);margin-inline:auto}
+section{position:relative;padding:3.5rem 0}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+/* ---- estrellas fijas (0 KB) ---- */
+.estrellas{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:clip}
+.estrellas i{position:absolute;top:0;left:0;width:1px;height:1px;border-radius:50%}
+.estrellas .lejos{box-shadow:663px 308px #FFF4E0,808px 98px #FFF4E0,148px 1097px #FFF4E0,192px 748px #FFF4E0,1193px 118px #FFF4E0,1039px 439px #FFF4E0,76px 176px #FFF4E0,888px 856px #FFF4E0,143px 492px #FFF4E0,185px 869px #FFF4E0,121px 253px #FFF4E0,457px 126px #FFF4E0,1181px 812px #FFF4E0,101px 452px #FFF4E0,95px 272px #FFF4E0,593px 858px #FFF4E0,295px 241px #FFF4E0,1169px 631px #FFF4E0,1147px 370px #FFF4E0,211px 384px #FFF4E0,762px 199px #FFF4E0,1121px 128px #FFF4E0,1155px 122px #FFF4E0,1267px 421px #FFF4E0,1016px 1088px #FFF4E0,875px 643px #FFF4E0,953px 928px #FFF4E0,740px 613px #FFF4E0,508px 368px #FFF4E0,1431px 499px #FFF4E0,167px 614px #FFF4E0,1075px 1013px #FFF4E0,703px 919px #FFF4E0,589px 149px #FFF4E0,241px 1048px #FFF4E0,856px 337px #FFF4E0,1550px 700px #FFF4E0,311px 1001px #FFF4E0,863px 80px #FFF4E0,1368px 158px #FFF4E0,1565px 642px #FFF4E0,696px 717px #FFF4E0,1217px 1017px #FFF4E0,1187px 934px #FFF4E0,140px 191px #FFF4E0,552px 970px #FFF4E0,1427px 133px #FFF4E0,124px 634px #FFF4E0,1325px 912px #FFF4E0,582px 790px #FFF4E0,1369px 710px #FFF4E0,46px 945px #FFF4E0,727px 344px #FFF4E0,1251px 239px #FFF4E0,1011px 120px #FFF4E0,446px 588px #FFF4E0,264px 507px #FFF4E0,814px 800px #FFF4E0,1016px 165px #FFF4E0,340px 919px #FFF4E0,822px 569px #FFF4E0,280px 881px #FFF4E0,1126px 570px #FFF4E0,1446px 850px #FFF4E0,734px 779px #FFF4E0,472px 309px #FFF4E0,169px 360px #FFF4E0,309px 475px #FFF4E0,1348px 477px #FFF4E0,24px 993px #FFF4E0,1206px 373px #FFF4E0,538px 577px #FFF4E0,8px 298px #FFF4E0,858px 1094px #FFF4E0,756px 652px #FFF4E0,257px 1055px #FFF4E0,1264px 110px #FFF4E0,935px 803px #FFF4E0,815px 817px #FFF4E0,807px 212px #FFF4E0,986px 820px #FFF4E0,127px 390px #FFF4E0,137px 427px #FFF4E0,902px 332px #FFF4E0,225px 696px #FFF4E0,1230px 107px #FFF4E0,209px 0px #FFF4E0,1160px 309px #FFF4E0,1098px 207px #FFF4E0,744px 52px #FFF4E0,144px 425px #FFF4E0,1257px 770px #FFF4E0,304px 516px #FFF4E0,711px 745px #FFF4E0,971px 251px #FFF4E0,236px 999px #FFF4E0,954px 983px #FFF4E0,990px 638px #FFF4E0,175px 295px #FFF4E0,209px 701px #FFF4E0,1516px 542px #FFF4E0,980px 330px #FFF4E0,1057px 47px #FFF4E0,420px 1081px #FFF4E0,740px 300px #FFF4E0,1413px 55px #FFF4E0,1552px 1081px #FFF4E0,610px 186px #FFF4E0,1425px 534px #FFF4E0,1061px 751px #FFF4E0,342px 728px #FFF4E0,1580px 456px #FFF4E0,1090px 1029px #FFF4E0,675px 456px #FFF4E0,1255px 399px #FFF4E0,490px 820px #FFF4E0,1515px 464px #FFF4E0,409px 1060px #FFF4E0,1009px 728px #FFF4E0,1497px 59px #FFF4E0;opacity:.5}
+.estrellas .cerca{width:2px;height:2px;box-shadow:57px 572px #FFC844,967px 530px #FFC844,396px 705px #FFC844,915px 715px #FFC844,746px 164px #FFC844,451px 209px #FFC844,464px 962px #FFC844,402px 691px #FFC844,418px 988px #FFC844,1278px 3px #FFC844,981px 704px #FFC844,1317px 173px #FFC844,1352px 245px #FFC844,795px 408px #FFC844,979px 365px #FFC844,888px 680px #FFC844,177px 810px #FFC844,948px 822px #FFC844,1522px 173px #FFC844,1484px 325px #FFC844,348px 260px #FFC844,56px 309px #FFC844,1209px 953px #FFC844,1343px 299px #FFC844,1252px 971px #FFC844,1346px 717px #FFC844,319px 268px #FFC844,43px 29px #FFC844,1487px 210px #FFC844,1078px 285px #FFC844,888px 398px #FFC844,432px 57px #FFC844,515px 435px #FFC844,599px 1026px #FFC844,492px 667px #FFC844,531px 858px #FFC844,268px 124px #FFC844,1515px 724px #FFC844,938px 1058px #FFC844,861px 1027px #FFC844,267px 1089px #FFC844,310px 1072px #FFC844,1045px 38px #FFC844,901px 375px #FFC844,1246px 8px #FFC844,1589px 306px #FFC844,352px 289px #FFC844,969px 246px #FFC844,1139px 126px #FFC844,667px 1061px #FFC844,1086px 988px #FFC844,1590px 217px #FFC844,1147px 116px #FFC844,508px 391px #FFC844,567px 86px #FFC844,1581px 200px #FFC844,1039px 926px #FFC844,1150px 57px #FFC844,1556px 129px #FFC844,907px 666px #FFC844;opacity:.85}
+@supports (animation-timeline:scroll()){.estrellas .lejos{animation:parall linear both;animation-timeline:scroll()}}
+@keyframes parall{to{transform:translateY(-140px)}}
+.tw{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--amar);box-shadow:0 0 8px 2px rgba(255,200,68,.6);animation:tw var(--d,3s) ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+/* ---- barra de plazos + cabecera ---- */
+.top{position:sticky;top:0;z-index:40}
+.plazos{background:var(--coral);color:var(--noche);font:600 .78rem/1.25 var(--cuerpo);text-align:center;padding:.45rem .75rem}
+.cab{display:flex;align-items:center;gap:.6rem;height:56px;padding:0 1rem;background:rgba(14,20,48,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--c12)}
+.marca{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--crema);font:800 1.1rem/1 var(--disp);letter-spacing:-.02em}
+.marca img{width:40px;height:40px;border-radius:50%;mix-blend-mode:screen}
+.menu{display:none;margin-left:auto;gap:1.4rem;font:600 .9rem/1 var(--cuerpo)}
+.menu a{color:var(--c70);text-decoration:none;transition:color .2s}
+.menu a:hover{color:var(--azul)}
+.cab .btn{margin-left:auto}
+/* ---- hero ---- */
+.hero{padding:1rem 0 2rem;min-height:calc(100svh - 86px);display:flex;align-items:center}
+.hero .cont{display:grid;gap:.6rem;text-align:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.4rem,9vw,6rem);font-variation-settings:'opsz' 96;line-height:.98;margin:.35rem 0 .4rem}
+.hero h1 .pal{white-space:nowrap;display:inline-block}
+.hero h1 .l{display:inline-block;animation:letra .22s var(--ease) both;animation-delay:calc(var(--i)*3.5ms)}
+.hero h1 .l:nth-child(2n){--rot:-5deg}
+@keyframes letra{from{transform:translateY(.3em) rotate(var(--rot,5deg))}to{transform:none}}
+.hero .sub{color:var(--c70);font-size:.98rem;max-width:34ch;margin-inline:auto}
+.escena{position:relative;height:340px;overflow:clip;--pz:210px;--rl:140px;--lz:64px;--px:0px;--py:0px;--dx:calc(50% + 82px);--dy:calc(50% - 88px);margin:.4rem 0 0 -1.25rem;width:calc(100% + 2.5rem)}
+.planeta{position:absolute;left:50%;top:50%;width:var(--pz);height:var(--pz);margin:calc(var(--pz)/-2) 0 0 calc(var(--pz)/-2);z-index:2;translate:var(--px) var(--py);cursor:pointer}
+.planeta img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px rgba(43,163,240,.18),0 24px 60px -10px rgba(0,0,0,.7),0 0 70px rgba(43,163,240,.25)}
+.anillo{position:absolute;inset:-9%;width:118%;height:118%;pointer-events:none;overflow:visible}
+.anillo ellipse{fill:none;stroke:var(--azul);stroke-width:3;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:100 120;stroke-dashoffset:0}
+.anillo.tras{z-index:-1;opacity:.55}
+.anillo.delante{z-index:3;clip-path:inset(50% 0 0 0)}
+.lunas{position:absolute;left:50%;top:50%;width:0;height:0;z-index:4;animation:orbita 40s linear infinite;translate:calc(var(--px)*-.6) calc(var(--py)*-.6)}
+.luna{position:absolute;left:0;top:0;width:var(--lz);height:var(--lz);margin:calc(var(--lz)/-2);transform:rotate(var(--a)) translateX(var(--rl)) rotate(calc(-1*var(--a)));border-radius:50%}
+.luna::before{content:"";position:absolute;left:50%;top:50%;height:3px;margin-top:-1.5px;width:var(--rl);transform-origin:0 50%;transform:rotate(calc(var(--a) + 180deg)) scaleX(0);background:linear-gradient(90deg,var(--coral),rgba(255,107,74,0));border-radius:3px;opacity:0;pointer-events:none}
+/* ---- llegada al planeta: entrada de 2,5 s, solo CSS; se repite al tocar el planeta ---- */
+.warp{position:absolute;inset:0;overflow:clip;pointer-events:none;z-index:0;--ox:50%;--oy:47%}
+.warp i{position:absolute;left:var(--ox);top:var(--oy);width:calc(var(--l,30)*1vmax);height:2px;margin-top:-1px;border-radius:2px;transform-origin:0 50%;background:linear-gradient(90deg,transparent,var(--wc,rgba(255,244,224,.85)) 55%,transparent);transform:rotate(var(--a)) translateX(2vmax) scaleX(0);opacity:0}
+.llega .warp i{animation:warp .95s cubic-bezier(.1,.8,.3,1) both;animation-delay:var(--dl,0s)}
+@keyframes warp{0%{transform:rotate(var(--a)) translateX(1vmax) scaleX(.05);opacity:0}20%{opacity:1;transform:rotate(var(--a)) translateX(4vmax) scaleX(1)}100%{transform:rotate(var(--a)) translateX(46vmax) scaleX(.1);opacity:0}}
+.llega .estrellas{animation:salto 1.5s cubic-bezier(.1,.7,.2,1) both;transform-origin:50% 45%}
+@keyframes salto{from{transform:scale(2.8)}to{transform:scale(1)}}
+.llega .planeta{animation:llega-pl 1.35s cubic-bezier(.2,.8,.25,1) .15s both}
+@keyframes llega-pl{from{transform:scale(.1) translateY(-18%);filter:blur(10px) brightness(1.8)}60%{filter:blur(0) brightness(1.25)}to{transform:none;filter:blur(0) brightness(1)}}
+.llega .anillo ellipse{animation:dibuja .85s cubic-bezier(.3,.7,.2,1) 1.15s both,anillo-ver 1.15s steps(1,end) both}
+@keyframes dibuja{from{stroke-dashoffset:105}to{stroke-dashoffset:0}}
+@keyframes anillo-ver{from{opacity:0}to{opacity:1}}
+.llega .luna{animation:dispara .8s cubic-bezier(.2,.9,.3,1.15) both;animation-delay:calc(1.3s + var(--n,0)*.14s)}
+@keyframes dispara{from{transform:rotate(var(--a)) translateX(0) rotate(calc(-1*var(--a))) scale(0)}to{transform:rotate(var(--a)) translateX(var(--rl)) rotate(calc(-1*var(--a))) scale(1)}}
+.llega .luna::before{animation:estela 1.05s ease-out both;animation-delay:calc(1.3s + var(--n,0)*.14s)}
+@keyframes estela{0%{transform:rotate(calc(var(--a) + 180deg)) scaleX(0);opacity:1}45%{transform:rotate(calc(var(--a) + 180deg)) scaleX(.9);opacity:.9}100%{transform:rotate(calc(var(--a) + 180deg)) scaleX(0);opacity:0}}
+.destello{position:absolute;left:var(--dx);top:var(--dy);width:6px;height:6px;margin:-3px;border-radius:50%;background:#fff;box-shadow:0 0 18px 6px rgba(255,200,68,.9),0 0 40px 14px rgba(255,200,68,.35);pointer-events:none;z-index:5;transform:scale(0);opacity:0}
+.destello::before,.destello::after{content:"";position:absolute;left:50%;top:50%;width:90px;height:2px;margin:-1px 0 0 -45px;background:linear-gradient(90deg,transparent,#FFF4E0 40%,#FFF4E0 60%,transparent);border-radius:2px}
+.destello::after{transform:rotate(90deg)}
+.llega .destello{animation:flash .55s cubic-bezier(.2,.8,.3,1) 2.05s both}
+@keyframes flash{0%{transform:scale(0) rotate(-30deg);opacity:0}35%{transform:scale(1.15) rotate(0);opacity:1}100%{transform:scale(.2) rotate(25deg);opacity:0}}
+.luna .cuerpo{display:block;width:100%;height:100%;border-radius:50%;animation:orbita 40s linear infinite reverse;position:relative}
+.luna img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px -4px rgba(0,0,0,.6),0 0 0 2px var(--c12)}
+.luna .eti{position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;background:var(--crema);color:var(--noche);font:600 .72rem/1 var(--cuerpo);padding:.35rem .6rem;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none}
+.lunas:hover,.lunas:focus-within,.lunas:hover .cuerpo,.lunas:focus-within .cuerpo{animation-play-state:paused}
+.luna:hover .eti,.luna:focus .eti{opacity:1}
+@keyframes orbita{to{transform:rotate(360deg)}}
+.precio{display:flex;align-items:baseline;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+.precio b{font:800 2rem/1 var(--disp);color:var(--amar)}
+.precio small{color:var(--c70);font-size:.8rem}
+.hero .btn.grande{width:100%;font-size:1.15rem;min-height:56px}
+.micro{color:var(--c70);font-size:.82rem}
+.confi{font-size:.82rem;color:var(--crema);display:flex;justify-content:center;gap:.4rem;flex-wrap:wrap}
+.confi svg{width:16px;height:16px;flex:none}
+.hero .wa-sec{font-size:.82rem;color:var(--azul)}
+.hero .txt2{display:grid;gap:.55rem}
+/* ---- pasos ---- */
+.pasos ol{list-style:none;display:grid;gap:1rem;margin-top:1.2rem;counter-reset:p}
+.pasos li{display:grid;grid-template-columns:52px 1fr;gap:.9rem;align-items:start;padding:1rem;border:1px solid var(--c12);border-radius:20px;background:rgba(255,244,224,.03)}
+.pasos svg{width:52px;height:52px;stroke:var(--amar);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pasos b{display:block;font:800 1.2rem/1.1 var(--disp);margin-bottom:.25rem}
+.pasos p{color:var(--c70);font-size:.93rem}
+/* ---- universo (wow) ---- */
+.uni{padding:0}
+.uni-wrap{position:relative;min-height:100svh;overflow:clip;display:flex;flex-direction:column;justify-content:center;padding:4rem 0 2rem}
+.uni--anim{height:320vh}
+.uni--anim .uni-wrap{position:sticky;top:0;height:100svh;min-height:0}
+.uni-dark{position:absolute;inset:0;background:var(--noche2);opacity:0;pointer-events:none}
+.uni-st{position:absolute;top:0;left:0;width:1px;height:1px;border-radius:50%;pointer-events:none}
+.uni-st.lejos{box-shadow:663px 308px #FFF4E0,808px 98px #FFF4E0,148px 1097px #FFF4E0,192px 748px #FFF4E0,1193px 118px #FFF4E0,1039px 439px #FFF4E0,76px 176px #FFF4E0,888px 856px #FFF4E0,143px 492px #FFF4E0,185px 869px #FFF4E0,121px 253px #FFF4E0,457px 126px #FFF4E0,1181px 812px #FFF4E0,101px 452px #FFF4E0,95px 272px #FFF4E0,593px 858px #FFF4E0,295px 241px #FFF4E0,1169px 631px #FFF4E0,1147px 370px #FFF4E0,211px 384px #FFF4E0,762px 199px #FFF4E0,1121px 128px #FFF4E0,1155px 122px #FFF4E0,1267px 421px #FFF4E0,1016px 1088px #FFF4E0,875px 643px #FFF4E0,953px 928px #FFF4E0,740px 613px #FFF4E0,508px 368px #FFF4E0,1431px 499px #FFF4E0,167px 614px #FFF4E0,1075px 1013px #FFF4E0,703px 919px #FFF4E0,589px 149px #FFF4E0,241px 1048px #FFF4E0,856px 337px #FFF4E0,1550px 700px #FFF4E0,311px 1001px #FFF4E0,863px 80px #FFF4E0,1368px 158px #FFF4E0,1565px 642px #FFF4E0,696px 717px #FFF4E0,1217px 1017px #FFF4E0,1187px 934px #FFF4E0,140px 191px #FFF4E0,552px 970px #FFF4E0,1427px 133px #FFF4E0,124px 634px #FFF4E0,1325px 912px #FFF4E0,582px 790px #FFF4E0,1369px 710px #FFF4E0,46px 945px #FFF4E0,727px 344px #FFF4E0,1251px 239px #FFF4E0,1011px 120px #FFF4E0,446px 588px #FFF4E0,264px 507px #FFF4E0,814px 800px #FFF4E0,1016px 165px #FFF4E0,340px 919px #FFF4E0,822px 569px #FFF4E0,280px 881px #FFF4E0,1126px 570px #FFF4E0,1446px 850px #FFF4E0,734px 779px #FFF4E0,472px 309px #FFF4E0,169px 360px #FFF4E0,309px 475px #FFF4E0,1348px 477px #FFF4E0,24px 993px #FFF4E0,1206px 373px #FFF4E0,538px 577px #FFF4E0,8px 298px #FFF4E0,858px 1094px #FFF4E0,756px 652px #FFF4E0,257px 1055px #FFF4E0,1264px 110px #FFF4E0,935px 803px #FFF4E0,815px 817px #FFF4E0,807px 212px #FFF4E0,986px 820px #FFF4E0,127px 390px #FFF4E0,137px 427px #FFF4E0,902px 332px #FFF4E0,225px 696px #FFF4E0,1230px 107px #FFF4E0,209px 0px #FFF4E0,1160px 309px #FFF4E0,1098px 207px #FFF4E0,744px 52px #FFF4E0,144px 425px #FFF4E0,1257px 770px #FFF4E0,304px 516px #FFF4E0,711px 745px #FFF4E0,971px 251px #FFF4E0,236px 999px #FFF4E0,954px 983px #FFF4E0,990px 638px #FFF4E0,175px 295px #FFF4E0,209px 701px #FFF4E0,1516px 542px #FFF4E0,980px 330px #FFF4E0,1057px 47px #FFF4E0,420px 1081px #FFF4E0,740px 300px #FFF4E0,1413px 55px #FFF4E0,1552px 1081px #FFF4E0,610px 186px #FFF4E0,1425px 534px #FFF4E0,1061px 751px #FFF4E0,342px 728px #FFF4E0,1580px 456px #FFF4E0,1090px 1029px #FFF4E0,675px 456px #FFF4E0,1255px 399px #FFF4E0,490px 820px #FFF4E0,1515px 464px #FFF4E0,409px 1060px #FFF4E0,1009px 728px #FFF4E0,1497px 59px #FFF4E0;opacity:.5}
+.uni-st.cerca{width:2px;height:2px;box-shadow:57px 572px #FFC844,967px 530px #FFC844,396px 705px #FFC844,915px 715px #FFC844,746px 164px #FFC844,451px 209px #FFC844,464px 962px #FFC844,402px 691px #FFC844,418px 988px #FFC844,1278px 3px #FFC844,981px 704px #FFC844,1317px 173px #FFC844,1352px 245px #FFC844,795px 408px #FFC844,979px 365px #FFC844,888px 680px #FFC844,177px 810px #FFC844,948px 822px #FFC844,1522px 173px #FFC844,1484px 325px #FFC844,348px 260px #FFC844,56px 309px #FFC844,1209px 953px #FFC844,1343px 299px #FFC844,1252px 971px #FFC844,1346px 717px #FFC844,319px 268px #FFC844,43px 29px #FFC844,1487px 210px #FFC844,1078px 285px #FFC844,888px 398px #FFC844,432px 57px #FFC844,515px 435px #FFC844,599px 1026px #FFC844,492px 667px #FFC844,531px 858px #FFC844,268px 124px #FFC844,1515px 724px #FFC844,938px 1058px #FFC844,861px 1027px #FFC844,267px 1089px #FFC844,310px 1072px #FFC844,1045px 38px #FFC844,901px 375px #FFC844,1246px 8px #FFC844,1589px 306px #FFC844,352px 289px #FFC844,969px 246px #FFC844,1139px 126px #FFC844,667px 1061px #FFC844,1086px 988px #FFC844,1590px 217px #FFC844,1147px 116px #FFC844,508px 391px #FFC844,567px 86px #FFC844,1581px 200px #FFC844,1039px 926px #FFC844,1150px 57px #FFC844,1556px 129px #FFC844,907px 666px #FFC844;opacity:.85}
+.uni-grid{position:relative;display:grid;gap:1rem;width:min(100% - 2.5rem,1180px);margin-inline:auto}
+.uni-txt{text-align:center;display:grid;grid-template-rows:auto 1fr;gap:.5rem;min-height:170px;align-content:start}
+.uni-txt>*{grid-area:2/1;align-self:start}
+.uni-txt .sobre{grid-area:1/1}
+.uni-h{margin:0;font-size:clamp(1.9rem,6.5vw,3.6rem)}
+.uni-h .w{display:inline-block}
+.uni-p{font-size:1.05rem;color:var(--c70);opacity:0}
+.uni-p b{color:var(--crema);font:800 1.5rem/1.15 var(--disp);display:block}
+.uni-fin{opacity:0;display:grid;gap:.9rem;justify-items:center}
+.uni-fin p{font:800 1.5rem/1.1 var(--disp)}
+.uni:not(.uni--anim) .uni-p{display:none}
+.uni:not(.uni--anim) .uni-fin{opacity:1;margin-top:1rem}
+.uni:not(.uni--anim) .uni-txt{display:block}
+.uni:not(.uni--anim) .uni-h{margin:.3rem 0 .8rem}
+.uni-esc{position:relative;height:350px;--R:118px;--pl:140px;--oz:100px;margin:0 auto;width:100%}
+.pluto{position:absolute;left:50%;top:50%;width:var(--pl);height:var(--pl);margin:calc(var(--pl)/-2);border-radius:50%;z-index:2;background:radial-gradient(circle at 35% 30%,#FFF4E0 0,#FF6B4A 38%,#8a3a2a 70%,#0E1430 100%);box-shadow:0 0 60px rgba(255,107,74,.35),0 0 0 1px rgba(255,244,224,.1)}
+.pluto-corazon{position:absolute;left:28%;top:36%;width:48%;height:46%;border-radius:55% 55% 48% 48%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 40%,rgba(255,244,224,.95),rgba(255,244,224,.35) 70%,transparent 100%);filter:blur(2px);opacity:.8}
+.pluto-foto{position:absolute;inset:0;border-radius:50%;overflow:hidden;opacity:0;display:grid;place-items:center;background:var(--noche)}
+.pluto-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.uni:not(.uni--anim) .pluto-foto{opacity:1}
+.tu-foto{position:relative;z-index:1;display:inline-block;padding:.3rem .7rem;border:2px dashed var(--amar);border-radius:999px;color:var(--amar);font:600 .8rem/1 var(--cuerpo);background:rgba(14,20,48,.6)}
+body.con-foto .tu-foto{display:none}
+.pluto-sombra{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 95%,rgba(0,0,0,.65),transparent 55%);opacity:0;z-index:2}
+.arm{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;transform:rotate(var(--a))}
+.orb{position:absolute;left:0;top:0;width:var(--oz);height:var(--oz);margin:calc(var(--oz)/-2);transform:translateX(var(--R)) rotate(calc(-1*var(--a))) scale(.7);transform-origin:center}
+.orb img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 10px 30px -6px rgba(0,0,0,.7),0 0 0 2px var(--c12)}
+.orb .eti{position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;font:600 .78rem/1 var(--cuerpo);background:var(--crema);color:var(--noche);padding:.4rem .65rem;border-radius:999px}
+.arm.arriba .orb .eti{top:auto;bottom:calc(100% + 8px)}
+.uni--anim .orb .eti{display:none}
+.uni--anim .arm,.uni--anim .orb{transform:none}
+/* ---- monta tu pack ---- */
+.pack .intro{text-align:center;max-width:46ch;margin-inline:auto}
+.pack .intro p{color:var(--c70)}
+.pack-orb{position:relative;height:350px;margin:1rem auto 0;width:100%;--R:122px;--mz:140px;--kz:96px;overflow:clip}
+.medallon{position:absolute;left:50%;top:50%;width:var(--mz);height:var(--mz);margin:calc(var(--mz)/-2);border-radius:50%;overflow:hidden;display:grid;place-items:center;box-shadow:0 0 0 3px var(--oro),0 0 0 9px rgba(212,175,55,.15),0 0 60px rgba(43,163,240,.25);background:var(--noche2)}
+.medallon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pk{position:absolute;left:50%;top:50%;width:var(--kz);height:var(--kz);margin:calc(var(--kz)/-2);z-index:2;transform:rotate(var(--a)) translateX(var(--R)) rotate(calc(-1*var(--a)));transition:transform .5s var(--ease);border-radius:50%}
+.pk-c{display:grid;justify-items:center;gap:.15rem;width:100%;height:100%;border-radius:50%;padding:.4rem 0;background:rgba(14,20,48,.78);box-shadow:inset 0 0 0 1.5px var(--c12);transition:box-shadow .25s,background .25s}
+.pk img{width:50px;height:50px;border-radius:50%;object-fit:cover}
+.pk b{font:800 .82rem/1 var(--disp)}
+.pk small{font-size:.68rem;color:var(--c70)}
+.pk:hover .pk-c{box-shadow:inset 0 0 0 1.5px var(--azul)}
+.pk.on{transform:rotate(var(--a)) translateX(calc(var(--R)*.78)) rotate(calc(-1*var(--a))) scale(1.06);animation:clic .18s var(--ease)}
+.pk.on .pk-c{background:rgba(24,18,40,.92);box-shadow:inset 0 0 0 2px var(--coral),0 0 24px rgba(255,107,74,.45)}
+@keyframes clic{from{scale:1.06}to{scale:1}}
+.pack-bar{margin-top:.5rem;padding:1rem;border-radius:20px;background:rgba(255,244,224,.05);border:1px solid var(--c12);display:grid;gap:.5rem;text-align:center}
+.pack-sum{font:800 1.15rem/1.2 var(--disp)}
+.pack-ah{color:var(--amar);font-weight:600}
+.pack-env{color:var(--azul);font-size:.9rem;font-weight:600}
+.pack-bar small{color:var(--c40);font-size:.72rem}
+/* ---- elige planeta ---- */
+.elige{padding-top:3rem}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;margin:.3rem 0 .6rem}
+.chips span{align-self:center;font-size:.78rem;color:var(--c40);margin-right:.2rem}
+.chip{padding:.45rem .85rem;border-radius:999px;background:rgba(255,244,224,.06);box-shadow:inset 0 0 0 1.5px var(--c12);font:600 .85rem/1 var(--cuerpo);color:var(--crema);transition:box-shadow .2s,background .2s}
+.chip[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--azul);background:rgba(43,163,240,.15)}
+.tarjs{display:grid;gap:1rem;margin-top:1.2rem;grid-template-columns:repeat(2,1fr)}
+.tarj{display:grid;gap:.5rem;justify-items:center;text-align:center;padding:1.2rem .8rem 1rem;border-radius:24px;border:1px solid var(--c12);background:rgba(255,244,224,.03);transition:transform .35s var(--ease),border-color .35s}
+.tarj:hover{transform:translateY(-6px);border-color:rgba(43,163,240,.5)}
+.tarj .aro{position:relative;width:118px;height:118px;border-radius:50%}
+.tarj .aro::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px dashed rgba(43,163,240,.55);transition:transform .9s var(--ease)}
+.tarj:hover .aro::after{transform:rotate(120deg)}
+.tarj img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.tarj h3{font-size:1.15rem}
+.tarj p{font-size:.85rem;color:var(--c70)}
+.tarj .pr{font:800 1rem/1.2 var(--disp);color:var(--amar)}
+.tarj[hidden]{display:none}
+.vacio{text-align:center;color:var(--c70);padding:1.5rem 0}
+.vacio[hidden]{display:none}
+/* ---- mascotas ---- */
+.masc .cont{display:grid;gap:1.2rem;align-items:center}
+.masc img{border-radius:28px;width:100%;aspect-ratio:700/908;object-fit:cover}
+.masc p{color:var(--c70)}
+.masc .pr{color:var(--amar);font:800 1.4rem/1.2 var(--disp);margin:.6rem 0}
+/* ---- garantía / foto / faq ---- */
+.gar .cont{display:grid;gap:1.4rem}
+.gar p{color:var(--c70);font-size:.98rem}
+.gar .txt{display:grid;gap:.8rem}
+.sino{display:grid;gap:.8rem}
+.sino div{padding:1rem;border-radius:18px;border:1px solid var(--c12)}
+.sino b{display:block;font:800 1rem/1.2 var(--disp);margin-bottom:.3rem}
+.sino .si b{color:var(--azul)}.sino .no b{color:var(--coral)}
+.faq details{border-top:1px solid var(--c12);padding:.9rem 0}
+.faq details:last-of-type{border-bottom:1px solid var(--c12)}
+.faq summary{cursor:pointer;font:800 1.05rem/1.2 var(--disp);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";color:var(--amar);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:.6rem;color:var(--c70)}
+/* ---- opiniones / empresas / cierre ---- */
+.opi{text-align:center;padding:2rem 0}
+.opi p{color:var(--c70);font-size:.95rem}
+.emp .caja{display:grid;gap:1rem;padding:1.4rem;border-radius:26px;border:1px solid var(--c12);background:rgba(255,244,224,.04)}
+.emp p.lead{color:var(--c70)}
+.emp form{display:grid;gap:.9rem}
+.emp label,.emp .campo{display:grid;gap:.35rem;font-size:.85rem;color:var(--c70)}
+.emp input,.emp select{background:rgba(14,20,48,.6);border:1.5px solid var(--c12);border-radius:12px;padding:.7rem .85rem;color:var(--crema);width:100%;color-scheme:dark}
+.emp input:focus,.emp select:focus{outline:2px solid var(--azul);outline-offset:1px}
+.emp .msg,.ficha .msg{color:var(--amar);font-weight:600;font-size:.9rem}
+.cierre{text-align:center;padding:4.5rem 0}
+.cierre h2{font-size:clamp(2.8rem,12vw,7rem)}
+.cierre .btn{margin:1rem 0 .8rem;min-width:240px}
+.cierre p{color:var(--c70);font-size:.9rem}
+/* ---- pie ---- */
+footer{position:relative;border-top:1px solid var(--c12);padding:2.5rem 0 6rem;font-size:.85rem;color:var(--c70)}
+footer .cont{display:grid;gap:1.4rem}
+footer .marca{font-size:1rem}
+footer b{color:var(--crema)}
+.pagos{display:flex;flex-wrap:wrap;gap:.4rem}
+.pagos span{display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .6rem;border-radius:8px;border:1px solid var(--c12);font-size:.75rem;font-weight:600;color:var(--crema)}
+.pagos svg{width:16px;height:16px;stroke:var(--amar);fill:none;stroke-width:1.6}
+.legal{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+.legal a{color:var(--c70);text-decoration:none}
+.legal a:hover{color:var(--azul)}
+footer .copy{font-size:.75rem;color:var(--c40)}
+/* ---- flotantes ---- */
+.barra-mov{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(14,20,48,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--c12);transform:translateY(calc(100% + 40px));transition:transform .4s var(--ease)}
+.barra-mov.ver{transform:none}
+.barra-mov .btn{width:100%}
+.wa-flot{position:fixed;right:14px;bottom:84px;z-index:44;width:50px;height:50px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.6);opacity:0;transform:scale(.6);transition:opacity .3s,transform .3s var(--ease);pointer-events:none}
+.wa-flot.ver{opacity:1;transform:none;pointer-events:auto}
+.wa-flot svg{width:28px;height:28px;fill:#fff}
+/* ---- ficha exprés ---- */
+.ficha{border:0;border-radius:24px 24px 0 0;background:var(--noche2);color:var(--crema);width:100%;max-width:100%;margin:auto 0 0;padding:0;box-shadow:0 -20px 60px rgba(0,0,0,.6)}
+.ficha::backdrop{background:rgba(5,8,20,.7);backdrop-filter:blur(3px)}
+.ficha form{display:grid;gap:.9rem;padding:1.2rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));max-height:92svh;overflow:auto}
+.ficha header{display:flex;justify-content:space-between;align-items:center}
+.ficha h3{font-size:1.5rem}
+.ficha .x{width:36px;height:36px;border-radius:50%;background:var(--c12);font-size:1.3rem;line-height:1}
+.ficha-prod{color:var(--amar);font-weight:600}
+.drop{display:flex;gap:.9rem;align-items:center;padding:.9rem;border:2px dashed rgba(43,163,240,.6);border-radius:16px;cursor:pointer;background:rgba(43,163,240,.06)}
+.drop img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.drop .ic{width:64px;height:64px;border-radius:50%;background:rgba(43,163,240,.15);display:grid;place-items:center;flex:none}
+.drop .ic svg{width:28px;height:28px;stroke:var(--azul);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.drop span{font-size:.88rem;color:var(--c70)}
+.drop b{color:var(--crema);display:block;font-size:1rem}
+.ficha fieldset{border:0;display:grid;gap:.45rem}
+.ficha legend{font-size:.8rem;color:var(--c70);margin-bottom:.35rem}
+.qty{display:flex;align-items:center;gap:.6rem}
+.qty button{width:40px;height:40px;border-radius:50%;background:var(--c12);font-size:1.3rem}
+.qty output{font:800 1.3rem/1 var(--disp);min-width:2ch;text-align:center}
+.qty small{color:var(--c70);font-size:.78rem;margin-left:.3rem}
+.fecha{font-weight:600}
+.fecha b{color:var(--amar)}
+.chk{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:var(--c70)}
+.chk input{width:20px;height:20px;accent-color:var(--coral);flex:none;margin-top:1px}
+.aviso{font-size:.8rem;color:var(--c70);padding:.7rem .9rem;border-radius:12px;background:rgba(255,200,68,.08);border-left:3px solid var(--amar)}
+[hidden]{display:none!important}
+/* ---- escritorio ---- */
+@media (min-width:900px){
+  .plazos{font-size:.86rem}
+  .cab{height:64px;padding:0 2rem}
+  .menu{display:flex}
+  .cab .menu+.btn{margin-left:1.4rem}
+  .hero{padding:2rem 0 3rem;min-height:calc(100vh - 96px)}
+  .hero .cont{grid-template-columns:1.05fr 1fr;grid-template-rows:auto auto;align-items:center;text-align:left;gap:1.2rem 2rem}
+  .hero .sub{margin-inline:0;font-size:1.15rem;max-width:40ch}
+  .hero .txt{display:grid;gap:.9rem;justify-items:start}
+  .hero h1{margin:.2rem 0}
+  .precio{justify-content:flex-start}
+  .precio b{font-size:2.6rem}
+  .hero .btn.grande{width:auto;min-width:280px}
+  .confi{justify-content:flex-start}
+  .escena{height:600px;--pz:360px;--rl:240px;--lz:84px;--dx:calc(50% + 140px);--dy:calc(50% - 150px);grid-column:2;grid-row:1/3;width:100%;margin:0}
+  .warp{--ox:74%;--oy:50%}
+  .hero .txt{grid-column:1;grid-row:1;align-self:end}
+  .hero .txt2{grid-column:1;grid-row:2;align-self:start;justify-items:start}
+  section{padding:5rem 0}
+  .pasos ol{grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .pasos li{grid-template-columns:1fr;gap:1.1rem;padding:1.6rem}
+  .uni--anim{height:300vh}
+  .uni--anim .uni-wrap{height:100vh}
+  .uni-grid{grid-template-columns:2fr 3fr;align-items:center;gap:3rem}
+  .uni-txt{text-align:left;min-height:260px}
+  .uni-fin{justify-items:start}
+  .uni-esc{height:680px;--R:230px;--pl:260px;--oz:170px}
+  .uni:not(.uni--anim) .uni-wrap{min-height:0}
+  .pack .cont{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}
+  .pack .intro{text-align:left;grid-column:1;margin:0}
+  .pack-orb{grid-column:2;grid-row:1/span 2;height:480px;--R:170px;--mz:180px;--kz:128px}
+  .pk img{width:66px;height:66px}
+  .pack-bar{grid-column:1;text-align:left;justify-items:start}
+  .tarjs{grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .masc .cont{grid-template-columns:1fr 1fr;gap:3rem}
+  .masc img{max-width:460px;justify-self:center}
+  .gar .cont{grid-template-columns:1fr 1fr 1fr;align-items:start;gap:2.5rem}
+  .emp .caja{grid-template-columns:1fr 1.2fr;gap:2.5rem;padding:2.5rem}
+  .emp form{grid-template-columns:1fr 1fr}
+  .emp form .full{grid-column:1/-1}
+  footer{padding-bottom:2.5rem}
+  footer .cont{grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem}
+  .barra-mov{display:none}
+  .wa-flot{bottom:24px;right:24px}
+  .ficha{border-radius:24px;margin:auto;max-width:520px}
+  .ficha form{max-height:88vh}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .lunas,.luna .cuerpo,.tw,.hero h1 .l,.estrellas,.estrellas .lejos,.planeta,.anillo ellipse,.luna,.luna::before,.destello{animation:none!important}
+  .warp,.destello{display:none}
+  .planeta{cursor:default}
+  .rv{opacity:1;transform:none;transition:none}
+  .btn,.tarj,.pk{transition:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Plutón Lab","url":"https://plutonlab.es/","telephone":"+34672856915","description":"Regalos personalizados impresos a todo color en nuestro taller: calcetines con tu cara, tazas, botellas, camisetas y hogar.","areaServed":{"@type":"Country","name":"ES"},"priceRange":"8 € - 45 €","sameAs":["https://www.instagram.com/plutonlab.es/","https://www.tiktok.com/@plutonlab.es","https://www.facebook.com/plutonlab.es/","https://www.youtube.com/@plutonlab"],"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+34672856915","availableLanguage":"es"}}
+</script>
+<link rel="stylesheet" href="../comun/catalogo.css" media="print" onload="this.media='all'">
+</head>
+<body class="llega">
+<div class="estrellas" aria-hidden="true"><i class="lejos"></i><i class="cerca"></i></div>
+
+<div class="top">
+  <div class="plazos" id="plazos">Pide antes de las 12:00 y sale hoy · Último día para Reyes: 29 dic</div><!-- PROVISIONAL: hora de corte y fecha de Reyes a confirmar con Juan -->
+  <header class="cab">
+    <a class="marca" href="#inicio"><img src="img/logo.webp" alt="" width="40" height="40">Plutón Lab</a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#calcetines">Calcetines</a><a href="#tazas">Tazas y botellas</a><a href="#camisetas">Camisetas</a><a href="#hogar">Hogar</a><a href="#pack">Packs</a><a href="#planetas">Para regalar</a><a href="#empresas">Empresas</a>
+    </nav>
+    <button class="btn peq abre-ficha" data-prod="Calcetines con tu cara · 12,95 €">Sube tu foto</button>
+  </header>
+</div>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="warp" aria-hidden="true"><i style="--a:-2.1deg;--l:22;--dl:0.18s"></i><i style="--a:10.9deg;--l:42;--dl:0.24s"></i><i style="--a:31.1deg;--l:18;--dl:0.41s"></i><i style="--a:45.7deg;--l:18;--dl:0.2s;--wc:rgba(255,200,68,.9)"></i><i style="--a:60.3deg;--l:18;--dl:0.25s"></i><i style="--a:76.5deg;--l:34;--dl:0.06s;--wc:rgba(255,107,74,.85)"></i><i style="--a:94.9deg;--l:38;--dl:0.26s"></i><i style="--a:109.3deg;--l:34;--dl:0.18s"></i><i style="--a:136.6deg;--l:18;--dl:0.25s"></i><i style="--a:142.9deg;--l:30;--dl:0.06s"></i><i style="--a:159.0deg;--l:26;--dl:0.25s;--wc:rgba(255,200,68,.9)"></i><i style="--a:182.2deg;--l:18;--dl:0.26s"></i><i style="--a:198.0deg;--l:26;--dl:0.04s"></i><i style="--a:215.3deg;--l:34;--dl:0.03s"></i><i style="--a:225.6deg;--l:38;--dl:0.24s"></i><i style="--a:248.8deg;--l:30;--dl:0.26s"></i><i style="--a:261.3deg;--l:26;--dl:0.11s;--wc:rgba(255,107,74,.85)"></i><i style="--a:274.3deg;--l:42;--dl:0.11s;--wc:rgba(255,200,68,.9)"></i><i style="--a:295.4deg;--l:34;--dl:0.22s"></i><i style="--a:309.0deg;--l:30;--dl:0.13s"></i><i style="--a:333.0deg;--l:18;--dl:0.23s"></i><i style="--a:339.6deg;--l:26;--dl:0.07s"></i></div>
+  <i class="tw" style="left:8%;top:12%;--d:3.2s" aria-hidden="true"></i><i class="tw" style="left:90%;top:18%;--d:4.1s;--dl:1s" aria-hidden="true"></i><i class="tw" style="left:14%;top:70%;--d:2.7s;--dl:.4s" aria-hidden="true"></i><i class="tw" style="left:82%;top:62%;--d:3.6s;--dl:1.6s" aria-hidden="true"></i><i class="tw" style="left:50%;top:6%;--d:5s;--dl:2s" aria-hidden="true"></i><i class="tw" style="left:30%;top:92%;--d:3.9s;--dl:.8s" aria-hidden="true"></i>
+  <div class="cont">
+    <div class="txt">
+      <p class="sobre">Tu idea, hecha realidad</p>
+      <h1 aria-label="Tu cara en unos calcetines"><span class="pal" aria-hidden="true"><span class="l" style="--i:0">T</span><span class="l" style="--i:1">u</span></span> <span class="pal" aria-hidden="true"><span class="l" style="--i:2">c</span><span class="l" style="--i:3">a</span><span class="l" style="--i:4">r</span><span class="l" style="--i:5">a</span></span> <span class="pal" aria-hidden="true"><span class="l" style="--i:6">e</span><span class="l" style="--i:7">n</span></span> <span class="pal" aria-hidden="true"><span class="l" style="--i:8">u</span><span class="l" style="--i:9">n</span><span class="l" style="--i:10">o</span><span class="l" style="--i:11">s</span></span> <span class="pal coral" aria-hidden="true"><span class="l" style="--i:12">c</span><span class="l" style="--i:13">a</span><span class="l" style="--i:14">l</span><span class="l" style="--i:15">c</span><span class="l" style="--i:16">e</span><span class="l" style="--i:17">t</span><span class="l" style="--i:18">i</span><span class="l" style="--i:19">n</span><span class="l" style="--i:20">e</span><span class="l" style="--i:21">s</span></span></h1>
+      <p class="sub">Sube una foto del móvil. La imprimimos en nuestro taller y le damos la vuelta a su día.</p>
+    </div>
+    <div class="escena" aria-label="Calcetines con caras impresas, con la taza LOVE, el calcetín con gato y el calcetín planetario orbitando">
+      <div class="planeta" id="planetaHero" title="Toca para repetir la llegada">
+        <svg class="anillo tras" viewBox="0 0 118 118" aria-hidden="true"><ellipse cx="59" cy="59" rx="57.5" ry="17.8" pathLength="100"/></svg>
+        <img src="img/hero-planeta.webp" alt="Calcetín blanco con las caras de una pareja impresas y corazones" width="800" height="800" fetchpriority="high" decoding="async">
+        <svg class="anillo delante" viewBox="0 0 118 118" aria-hidden="true"><ellipse cx="59" cy="59" rx="57.5" ry="17.8" pathLength="100"/></svg>
+      </div>
+      <div class="lunas">
+        <button class="luna" style="--a:-70deg;--n:0" type="button" aria-label="Calcetines con tu mascota"><span class="cuerpo"><img src="img/luna-mascota.webp" alt="" width="300" height="300"><span class="eti">Calcetines con tu mascota</span></span></button>
+        <button class="luna" style="--a:50deg;--n:1" type="button" aria-label="Taza con tu foto"><span class="cuerpo"><img src="img/taza.webp" alt="" width="300" height="300"><span class="eti">Taza con tu foto</span></span></button>
+        <button class="luna" style="--a:170deg;--n:2" type="button" aria-label="Calcetines con diseños nuestros"><span class="cuerpo"><img src="img/luna-planeta.webp" alt="" width="300" height="300"><span class="eti">Calcetines con diseños nuestros</span></span></button>
+      </div>
+      <i class="destello" aria-hidden="true"></i>
+    </div>
+    <div class="txt2">
+      <p class="precio"><b>12,95 €</b><small>IVA incluido · Envío gratis desde 35 €</small></p><!-- PROVISIONAL: precio del calcetín y umbral de envío gratis -->
+      <p><button class="btn grande abre-ficha mag" id="ctaHero" data-prod="Calcetines con tu cara · 12,95 €">Sube tu foto</button></p>
+      <p class="micro">Del carrete vale. La revisa una persona antes de imprimir.</p>
+      <p class="confi"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC844" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Impreso en nuestro taller · Si llega mal, lo rehacemos</p>
+      <p class="wa-sec"><a href="https://wa.me/34672856915?text=Hola%2C%20Plut%C3%B3n%20Lab.%20Quiero%20montar%20un%20pack%20con%20la%20misma%20foto%20y%20tengo%20una%20duda." target="_blank" rel="noopener">¿Dudas con la foto? Escríbenos por WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CÓMO FUNCIONA ===== -->
+<section class="pasos" id="como">
+  <div class="cont">
+    <p class="sobre rv">Tres pasos</p>
+    <ol>
+      <li class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M24 32V16m-6 6 6-6 6 6"/><path d="M21 9h6"/></svg><div><b>Sube la foto.</b><p>La del móvil sirve.</p></div></li>
+      <li class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s7-12 20-12 20 12 20 12-7 12-20 12S4 24 4 24z"/><circle cx="24" cy="24" r="6"/><path d="m34 36 4 4 8-8"/></svg><div><b>La revisamos y la imprimimos.</b><p>Una persona la mira antes. Impresa a todo color en nuestro taller, no se despega ni se agrieta.</p></div></li>
+      <li class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M28 6c6 0 12 6 12 12 0 10-14 22-14 22s-14-12-14-22C12 12 22 6 28 6z" transform="rotate(-45 24 24)"/><circle cx="26" cy="20" r="3"/><path d="M14 34c-4 0-6 4-6 8 4 0 8-2 8-6"/><path d="m32 30 6 2-2 6"/></svg><div><b>Te llega.</b><p>Con la fecha concreta antes de pagar. Sale de nuestro taller, no de otro planeta.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== UNIVERSO PLUTÓN (momento wow) ===== -->
+<section class="uni" id="universo">
+  <div class="uni-wrap">
+    <div class="uni-dark" aria-hidden="true"></div>
+    <i class="uni-st lejos" aria-hidden="true"></i><i class="uni-st cerca" aria-hidden="true"></i>
+    <div class="uni-grid">
+      <div class="uni-txt">
+        <p class="sobre">Universo Plutón</p>
+        <h2 class="uni-h"><span class="w">Todo</span> <span class="w">gira</span> <span class="w">alrededor</span> <span class="w">de</span> <span class="w">tu</span> <span class="w">foto.</span></h2>
+        <p class="uni-p" data-step="2">La foto se convierte en el centro. Los regalos llegan en órbita.</p>
+        <p class="uni-p" data-step="3"><b>Calcetines con tu cara · 12,95 €</b></p><!-- PROVISIONAL -->
+        <p class="uni-p" data-step="4"><b>Taza con tu foto · desde 10 €</b></p><!-- PROVISIONAL -->
+        <p class="uni-p" data-step="5"><b>Camiseta · 17,50 €</b></p><!-- PROVISIONAL -->
+        <div class="uni-fin"><p>Una foto, tres regalos.</p><a class="btn" href="#pack">Monta tu pack</a></div>
+      </div>
+      <div class="uni-esc" aria-hidden="true">
+        <div class="pluto">
+          <div class="pluto-corazon"></div>
+          <div class="pluto-foto"><img class="foto-usuario" src="img/gato.webp" alt="" width="300" height="300" loading="lazy"><span class="tu-foto">tu foto</span></div>
+          <div class="pluto-sombra"></div>
+        </div>
+        <div class="arm arriba" style="--a:-90deg"><div class="orb"><img src="img/hero-planeta.webp" alt="" width="800" height="800"><span class="eti">Calcetines con tu cara · 12,95 €</span></div></div>
+        <div class="arm" style="--a:30deg"><div class="orb"><img src="img/taza.webp" alt="" width="300" height="300"><span class="eti">Taza con tu foto · desde 10 €</span></div></div>
+        <div class="arm" style="--a:150deg"><div class="orb"><img src="img/perro.webp" alt="" width="420" height="420" loading="lazy"><span class="eti">Camiseta · 17,50 €</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MONTA TU PACK ===== -->
+<section class="pack" id="pack">
+  <div class="cont">
+    <div class="intro rv">
+      <p class="sobre">Monta tu pack</p>
+      <h2>Una foto, tres regalos</h2>
+      <p>Toca lo que quieres regalar. Se une a tu foto y ves el precio al momento.</p>
+    </div>
+    <div class="pack-orb">
+      <div class="medallon"><img class="foto-usuario" src="img/gato.webp" alt="" width="300" height="300" loading="lazy"><span class="tu-foto">tu foto</span></div>
+      <button class="pk" type="button" data-k="calcetin" style="--a:-90deg" aria-pressed="false"><span class="pk-c"><img src="img/hero-planeta.webp" alt="" width="800" height="800"><b>Calcetín</b><small>12,95 €</small></span></button>
+      <button class="pk" type="button" data-k="taza" style="--a:30deg" aria-pressed="false"><span class="pk-c"><img src="img/taza.webp" alt="" width="300" height="300"><b>Taza</b><small>desde 10 €</small></span></button>
+      <button class="pk" type="button" data-k="camiseta" style="--a:150deg" aria-pressed="false"><span class="pk-c"><img src="img/perro.webp" alt="" width="420" height="420" loading="lazy"><b>Camiseta</b><small>17,50 €</small></span></button>
+    </div>
+    <div class="pack-bar">
+      <p class="pack-sum" id="packSum">Elige uno para empezar.</p>
+      <p class="pack-ah" id="packAh" hidden>Pack: <b id="packPrecio"></b> · Ahorras <b id="packAhorro">0 €</b></p><!-- PROVISIONAL: precio del pack y ahorro -->
+      <p class="pack-env" id="packEnv" hidden>Pasas de 35 € y el envío es gratis.</p><!-- PROVISIONAL -->
+      <p><button class="btn" id="packBtn" type="button" disabled>Quiero este pack</button></p>
+      <small>Precios y descuento del pack provisionales: pendientes de confirmar.</small>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ELIGE PLANETA ===== -->
+<section class="elige" id="planetas">
+  <div class="cont">
+    <p class="sobre rv">Elige planeta</p>
+    <h2 class="rv">¿Para quién es?</h2>
+    <div class="chips" id="chipsQuien" role="group" aria-label="Para quién"><span>Para</span>
+      <button class="chip" data-q="papa" aria-pressed="false">papá</button><button class="chip" data-q="mama" aria-pressed="false">mamá</button><button class="chip" data-q="pareja" aria-pressed="false">pareja</button><button class="chip" data-q="abuelos" aria-pressed="false">abuelos</button><button class="chip" data-q="mascota" aria-pressed="false">mascota</button><button class="chip" data-q="invisible" aria-pressed="false">amigo invisible</button>
+    </div>
+    <div class="chips" id="chipsPres" role="group" aria-label="Presupuesto"><span>Presupuesto</span>
+      <button class="chip" data-p="b" aria-pressed="false">menos de 15 €</button><button class="chip" data-p="m" aria-pressed="false">15 a 25 €</button><button class="chip" data-p="a" aria-pressed="false">más de 25 €</button>
+    </div>
+    <div class="tarjs" id="tarjs">
+      <article class="tarj" data-q="papa pareja abuelos invisible" data-p="b">
+        <div class="aro"><img src="img/calcetines.webp" alt="Calcetines con diseño pop art" width="420" height="420" loading="lazy"></div>
+        <h3>Calcetines</h3><p>Tu cara, la de tu perro o un diseño nuestro. Para quien lo vea con los zapatos fuera.</p>
+        <p class="pr">12,95 €</p><!-- PROVISIONAL --><button class="btn peq abre-ficha" data-prod="Calcetines con tu cara · 12,95 €">Crear</button>
+      </article>
+      <article class="tarj" data-q="mascota pareja papa mama" data-p="b">
+        <div class="aro"><img src="img/luna-mascota.webp" alt="Calcetín con la cara de un gato negro" width="300" height="300" loading="lazy"></div>
+        <h3>Con tu mascota</h3><p>Sí, también vale una foto de perfil algo borrosa. Si no se ve bien, te pedimos otra antes de imprimir.</p>
+        <p class="pr">Desde 12,95 €</p><!-- PROVISIONAL --><button class="btn peq abre-ficha" data-prod="Calcetines con tu mascota · desde 12,95 €">Crear</button>
+      </article>
+      <article class="tarj" data-q="papa mama pareja invisible" data-p="m">
+        <div class="aro"><img src="img/camiseta.webp" alt="Camiseta blanca con el diseño Modo Relax" width="420" height="420" loading="lazy"></div>
+        <h3>Camisetas</h3><p>Tu foto, tu frase o un diseño nuestro. Hecha en el taller a medida de tu idea.</p>
+        <p class="pr">17,50 €</p><!-- PROVISIONAL --><button class="btn peq abre-ficha" data-prod="Camiseta con tu foto · 17,50 €">Crear</button>
+      </article>
+      <article class="tarj" data-q="mama papa abuelos pareja invisible" data-p="b">
+        <div class="aro"><img src="img/botella.webp" alt="Botella de acero con notas musicales" width="420" height="420" loading="lazy"></div>
+        <h3>Tazas y botellas</h3><p>Tazas con tu foto y botellas de acero con tu nombre. Para el café y para el gimnasio.</p>
+        <p class="pr">Tazas desde 10 € · Botellas 13 €</p><!-- PROVISIONAL --><button class="btn peq abre-ficha" data-prod="Taza con tu foto · desde 10 €">Crear</button>
+      </article>
+      <article class="tarj" data-q="mama abuelos pareja" data-p="b m a">
+        <div class="aro"><img src="img/hogar.webp" alt="Reloj de pared con una foto de playa" width="420" height="420" loading="lazy"></div>
+        <h3>Hogar</h3><p>Cojines, relojes, cuadros y llaveros. Tu foto en casa, a la vista de todos.</p>
+        <p class="pr">Desde 8 €</p><!-- PROVISIONAL --><button class="btn peq abre-ficha" data-prod="Hogar con tu foto · desde 8 €">Crear</button>
+      </article>
+      <article class="tarj" data-q="pareja papa mama mascota invisible" data-p="m a">
+        <div class="aro"><img src="img/hero-planeta.webp" alt="Calcetín con caras impresas" width="800" height="800"></div>
+        <h3>Packs</h3><p>Pack completo: la misma foto en tres regalos.</p>
+        <p class="pr">Calcetín + taza = 22,95 €</p><!-- PROVISIONAL, suma de precios --><a class="btn peq" href="#pack">Montar</a>
+      </article>
+    </div>
+    <p class="vacio" id="vacio" hidden>Ahí no tenemos nada todavía. Prueba con otro presupuesto.</p>
+  </div>
+</section>
+
+<!-- ===== CATÁLOGO REAL ===== -->
+<section id="tienda" class="pc" data-base="../comun/" data-accion="#inicio" data-eyebrow="Todo el universo Plutón" data-titulo="Todos nuestros planetas" style="--pc-bg:#0E1430;--pc-card:#151C3D;--pc-ink:#FFF4E0;--pc-mute:rgba(255,244,224,.74);--pc-line:rgba(255,244,224,.14);--pc-accent:#FF6B4A;--pc-accent-ink:#0E1430;--pc-foto:#F3EEE4;--pc-radius:20px;--pc-titulo:'Bricolage Grotesque',system-ui,sans-serif;--pc-tabs-top:84px"><noscript><p>El catálogo necesita JavaScript.</p></noscript></section>
+
+<!-- ===== MASCOTAS ===== -->
+<section class="masc" id="mascotas">
+  <div class="cont">
+    <img src="img/mascota-grande.webp" alt="Calcetines blancos con la cara de un gato negro, corazones y huellas" width="700" height="908" loading="lazy" class="rv">
+    <div class="rv">
+      <p class="sobre">Mascotas</p>
+      <h2>Con la cara de tu perro o tu gato</h2>
+      <p>Sí, también vale una foto de perfil algo borrosa. Si no se ve bien, te pedimos otra antes de imprimir.</p>
+      <p class="pr">Desde 12,95 €</p><!-- PROVISIONAL -->
+      <button class="btn abre-ficha" data-prod="Calcetines con tu mascota · desde 12,95 €">Sube la foto de tu mascota</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GARANTÍA + QUÉ FOTO + FAQ ===== -->
+<section class="gar" id="garantia">
+  <div class="cont">
+    <div class="txt rv">
+      <p class="sobre">Antes de pedir</p>
+      <h2>Si llega mal, lo rehacemos</h2>
+      <p>Cada pedido lleva tu foto. Por eso es tuyo y único y no admite devolución, según el artículo 103.c de la Ley General para la Defensa de los Consumidores.</p>
+      <p>Si llega con un defecto o con un error nuestro, lo rehacemos gratis o te devolvemos el dinero. Son 3 años de garantía legal, artículo 120.</p>
+      <p>Antes de imprimir, una persona mira tu foto. Si no se ve bien, te escribimos.</p>
+    </div>
+    <div class="rv">
+      <p class="sobre">Qué foto necesito</p>
+      <div class="sino" style="margin-top:.8rem">
+        <div class="si"><b>Así sí</b><p>De frente, con luz, una sola cara. Del carrete del móvil sin filtros.</p></div>
+        <div class="no"><b>Así no</b><p>A oscuras, de lejos, con gafas de sol, una captura pequeña de WhatsApp.</p></div>
+      </div>
+      <p style="margin-top:.8rem">Si la foto va justa, te escribimos antes de imprimir.</p>
+    </div>
+    <div class="faq rv">
+      <p class="sobre" style="margin-bottom:.8rem">Preguntas frecuentes</p>
+      <details><summary>¿Y si la foto sale mal?</summary><p>La revisa una persona antes de imprimir. Si no vale, te escribimos. Si llega con un error nuestro, la rehacemos gratis.</p></details>
+      <details><summary>¿Llega para la fecha que necesito?</summary><p>Pide antes de las 12:00 y sale hoy. En la ficha ves la fecha concreta antes de pagar.</p></details><!-- PROVISIONAL: hora de corte -->
+      <details><summary>¿Puedo devolverlo?</summary><p>Es tuyo y único, por eso no admite devolución. Si llega con un defecto o un error nuestro, lo rehacemos o te devolvemos el dinero.</p></details>
+      <details><summary>¿Qué tallas hay?</summary><p>Calcetines en tres tallas: 35-38, 39-42 y 43-46.</p></details><!-- CONFIRMAR CON JUAN: tallas reales -->
+      <details><summary>¿Qué hacéis con mi foto?</summary><p>Solo la usamos para imprimir tu pedido.</p></details><!-- CONFIRMAR CON JUAN: plazo de borrado -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== OPINIONES ===== -->
+<section class="opi"><div class="cont"><p class="rv">Las primeras opiniones llegan en enero. Se publican verificadas y con foto.</p></div></section><!-- Reseñas reales: llegan tras los primeros pedidos -->
+
+<!-- ===== EMPRESAS Y DESPEDIDAS ===== -->
+<section class="emp" id="empresas">
+  <div class="cont">
+    <div class="caja rv">
+      <div>
+        <p class="sobre">Empresas y despedidas</p>
+        <h2>Veinticinco pares con la cara del novio</h2>
+        <p class="lead">Despedidas, equipos, bodas y empresas. Un diseño, la cantidad que necesites y la fecha que te corre prisa.</p>
+      </div>
+      <form id="fEmp" novalidate>
+        <label>Producto<select name="producto"><option>Calcetines</option><option>Tazas</option><option>Camisetas</option><option>Botellas</option><option>Otro</option></select></label>
+        <div class="campo"><span>Cantidad aproximada</span><div class="chips" id="chipsCant" style="margin:0"><button type="button" class="chip" aria-pressed="true">10</button><button type="button" class="chip" aria-pressed="false">25</button><button type="button" class="chip" aria-pressed="false">50</button><button type="button" class="chip" aria-pressed="false">+</button></div></div>
+        <label>Fecha en la que lo necesitas<input type="date" name="fecha"></label>
+        <label>Nombre<input type="text" name="nombre" autocomplete="name"></label>
+        <label class="full">WhatsApp o email<input type="text" name="contacto" autocomplete="tel"></label>
+        <div class="full"><button class="btn" type="submit">Pedir presupuesto</button></div>
+        <p class="full micro">Te respondemos con precio y plazo. No hay compromiso hasta que tú lo digas.</p>
+        <p class="full msg" id="empMsg" hidden>Maqueta: aquí se enviará el presupuesto.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CIERRE ===== -->
+<section class="cierre">
+  <div class="cont rv">
+    <h2>¿Despegamos?</h2>
+    <p><button class="btn grande abre-ficha" data-prod="Calcetines con tu cara · 12,95 €">Sube tu foto</button></p>
+    <p><a href="https://wa.me/34672856915?text=Hola%2C%20Plut%C3%B3n%20Lab.%20Quiero%20montar%20un%20pack%20con%20la%20misma%20foto%20y%20tengo%20una%20duda." target="_blank" rel="noopener">¿Dudas con la foto? Escríbenos por WhatsApp.</a></p>
+  </div>
+</section>
+</main>
+
+<!-- ===== PIE ===== -->
+<footer>
+  <div class="cont">
+    <div>
+      <a class="marca" href="#inicio"><img src="img/logo.webp" alt="" width="40" height="40" loading="lazy">Plutón Lab</a>
+      <p style="margin-top:.8rem"><b>Plutón Lab. Tu idea, hecha realidad.</b></p>
+      <p style="margin-top:.5rem">Solo imprimimos tus fotos y nuestros diseños. Nada de personajes ni marcas.</p>
+      <p style="margin-top:.5rem">Productos personalizados sin derecho de desistimiento, artículo 103.c. Garantía legal de 3 años.</p>
+    </div>
+    <div>
+      <p><b>Pagos</b></p><!-- CONFIRMAR cuáles estarán activos -->
+      <p class="pagos" style="margin-top:.5rem">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Bizum</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Tarjeta</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M9 12h6"/></svg>Apple Pay</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="12" cy="12" r="2"/></svg>Google Pay</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20 8 4h7a4 4 0 0 1 0 8h-4l-1 8z"/></svg>PayPal</span>
+      </p>
+      <p style="margin-top:1rem"><b>WhatsApp</b> <a href="https://wa.me/34672856915" target="_blank" rel="noopener">+34 672 856 915</a></p>
+      <p style="margin-top:.4rem"><b>Redes</b> <a href="https://www.instagram.com/plutonlab.es/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@plutonlab.es" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/plutonlab.es/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@plutonlab" target="_blank" rel="noopener">YouTube</a></p>
+    </div>
+    <div>
+      <p class="legal"><a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a><a href="#">Condiciones de venta</a><a href="#">Envíos</a><a href="#">Contacto</a></p>
+      <p class="copy" style="margin-top:1rem">© 2026 Plutón Lab.</p><!-- PENDIENTE: titular y NIF -->
+    </div>
+  </div>
+</footer>
+
+<div class="barra-mov" id="barraMov"><button class="btn abre-ficha" data-prod="Calcetines con tu cara · 12,95 €">Sube tu foto · 12,95 €</button></div><!-- PROVISIONAL: precio -->
+<a class="wa-flot" id="waFlot" href="https://wa.me/34672856915?text=Hola%2C%20Plut%C3%B3n%20Lab.%20Quiero%20montar%20un%20pack%20con%20la%20misma%20foto%20y%20tengo%20una%20duda." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<input type="file" id="foto" accept="image/*" hidden>
+
+<dialog class="ficha" id="ficha" aria-labelledby="fichaT">
+  <form method="dialog">
+    <header><h3 id="fichaT">Ficha exprés</h3><button class="x" value="cancel" aria-label="Cerrar">×</button></header>
+    <p class="ficha-prod" id="fichaProd">Calcetines con tu cara · 12,95 €</p>
+    <label class="drop" for="foto">
+      <img id="fichaThumb" alt="" hidden><span class="ic" id="fichaIc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5m-5 5 5-5 5 5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span>
+      <span id="fotoTxt"><b>Tu foto</b>Del carrete. De frente, con luz y una sola cara.</span>
+    </label>
+    <p class="msg" id="fotoMsg" hidden></p>
+    <fieldset id="fsTalla"><legend>Talla</legend><div class="chips" style="margin:0"><button type="button" class="chip" aria-pressed="true">35-38</button><button type="button" class="chip" aria-pressed="false">39-42</button><button type="button" class="chip" aria-pressed="false">43-46</button></div></fieldset><!-- CONFIRMAR CON JUAN: tallas -->
+    <fieldset><legend>Cantidad</legend><div class="qty"><button type="button" id="qMenos" aria-label="Menos">−</button><output id="qty">1</output><button type="button" id="qMas" aria-label="Más">+</button><small>2 pares −10 %, 3 pares −15 %</small></div></fieldset><!-- PROVISIONAL: descuentos por cantidad -->
+    <p class="fecha">Recíbelo el <b id="fechaEntrega">—</b></p><!-- PROVISIONAL: hoy + 1 día de taller + 2 de transporte, sin domingos -->
+    <label class="chk"><input type="checkbox" id="permiso"> Tengo permiso de las personas que salen en la foto.</label>
+    <p class="aviso">Es tuyo y único: no admite devolución. Si llega con un error nuestro, lo rehacemos gratis. Garantía legal de 3 años.</p>
+    <button type="button" class="btn" id="addCart">Añadir al carrito</button>
+    <p class="msg" id="maqueta" hidden>Maqueta: aquí se abrirá el carrito de Shopify.</p>
+  </form>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- precios PROVISIONALES (pendientes de que Juan apruebe la tabla) ---- */
+var PRECIOS={calcetin:12.95,taza:10,camiseta:17.5};   // PROVISIONAL
+var NOMBRE={calcetin:'Calcetín',taza:'Taza',camiseta:'Camiseta'};
+var DTO={1:0,2:.10,3:.12};                              // PROVISIONAL: 2 regalos −10 %, 3 regalos −12 % (cifras de ejemplo, no aprobadas)
+var ENVIO_GRATIS=35;                                    // PROVISIONAL
+var CORTE=12;                                           // PROVISIONAL: hora de corte
+var eur=function(n){return n.toFixed(2).replace('.',',')+' €'};
+
+/* ---- barra de plazos: si pasó la hora de corte ---- */
+var ahora=new Date();
+if(ahora.getHours()>=CORTE){$('#plazos').textContent='Pide hoy y sale mañana · Último día para Reyes: 29 dic';}
+
+/* ---- reveals (con respaldo por tiempo) ---- */
+var rvs=$$('.rv');
+if('IntersectionObserver' in window && !reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  rvs.forEach(function(el){io.observe(el)});
+  setTimeout(function(){rvs.forEach(function(el){el.classList.add('in')})},2500);
+}else{rvs.forEach(function(el){el.classList.add('in')});}
+
+/* ---- barra flotante móvil + WhatsApp tras el primer scroll ---- */
+var cta=$('#ctaHero'),barra=$('#barraMov'),wa=$('#waFlot');
+new IntersectionObserver(function(es){barra.classList.toggle('ver',!es[0].isIntersecting&&es[0].boundingClientRect.top<0)},{threshold:0}).observe(cta);
+var onScroll=function(){wa.classList.toggle('ver',scrollY>400)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---- llegada al planeta: repetir al tocar; el planeta sigue al dedo o al ratón ---- */
+var esc=$('.escena'),pl=$('#planetaHero');
+pl.addEventListener('click',function(){if(reduce)return;document.body.classList.remove('llega');void pl.offsetWidth;document.body.classList.add('llega');});
+if(!reduce){
+  var tx=0,ty=0,cx=0,cy=0,raf=0;
+  var paso=function(){cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;esc.style.setProperty('--px',(cx*16).toFixed(2)+'px');esc.style.setProperty('--py',(cy*12).toFixed(2)+'px');raf=(Math.abs(tx-cx)+Math.abs(ty-cy)>.002)?requestAnimationFrame(paso):0;};
+  var mueve=function(x,y){tx=(x/innerWidth-.5)*2;ty=(y/innerHeight-.5)*2;if(!raf)raf=requestAnimationFrame(paso);};
+  addEventListener('pointermove',function(e){if(e.pointerType==='mouse')mueve(e.clientX,e.clientY)},{passive:true});
+  addEventListener('touchmove',function(e){var t=e.touches[0];if(t)mueve(t.clientX,t.clientY)},{passive:true});
+  addEventListener('touchend',function(){mueve(innerWidth/2,innerHeight/2)},{passive:true});
+}
+
+/* ---- botón magnético (solo puntero fino) ---- */
+if(matchMedia('(pointer:fine)').matches && !reduce){
+  $$('.mag').forEach(function(b){
+    b.parentNode.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);if(Math.abs(dx)<r.width&&Math.abs(dy)<r.height*2){b.style.transform='translate('+Math.max(-6,Math.min(6,dx*.15))+'px,'+Math.max(-6,Math.min(6,dy*.15))+'px)';}});
+    b.parentNode.addEventListener('mouseleave',function(){b.style.transform=''});
+  });
+}
+
+/* ---- ficha exprés ---- */
+var ficha=$('#ficha'),qty=1,qOut=$('#qty');
+function fechaEntrega(){
+  var d=new Date(),dias=(d.getHours()>=CORTE?1:0)+1+2; // taller 1 + transporte 2
+  while(dias>0){d.setDate(d.getDate()+1);if(d.getDay()!==0)dias--;}
+  return d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+}
+function abreFicha(prod){
+  $('#fichaProd').textContent=prod||'Calcetines con tu cara · 12,95 €';
+  $('#fechaEntrega').textContent=fechaEntrega();
+  $('#maqueta').hidden=true;
+  $('#fsTalla').hidden=!/Calcet/i.test($('#fichaProd').textContent);
+  if(typeof ficha.showModal==='function'){ficha.showModal();}else{ficha.setAttribute('open','');}
+}
+$$('.abre-ficha').forEach(function(b){b.addEventListener('click',function(){abreFicha(b.dataset.prod)})});
+$('#qMenos').addEventListener('click',function(){qty=Math.max(1,qty-1);qOut.value=qty});
+$('#qMas').addEventListener('click',function(){qty=Math.min(9,qty+1);qOut.value=qty});
+$('#addCart').addEventListener('click',function(){$('#maqueta').hidden=false});
+$$('.chips').forEach(function(g){
+  var multi=g.id==='chipsQuien'||g.id==='chipsPres';
+  g.addEventListener('click',function(e){
+    var c=e.target.closest('.chip');if(!c)return;
+    if(multi){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');filtrar();}
+    else{$$('.chip',g).forEach(function(x){x.setAttribute('aria-pressed',x===c)});}
+  });
+});
+
+/* ---- foto del usuario → planeta ---- */
+var inputFoto=$('#foto');
+inputFoto.addEventListener('change',function(){
+  var f=inputFoto.files&&inputFoto.files[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(){
+    var url=r.result,im=new Image();
+    im.onload=function(){
+      var peq=Math.min(im.naturalWidth,im.naturalHeight)<600,msg=$('#fotoMsg');
+      msg.hidden=false;msg.textContent=peq?'Esta foto es pequeña y puede salir borrosa. Prueba con otra, o escríbenos y la miramos.':'Foto lista. Ya tienes planeta.';
+      msg.style.color=peq?'#FF6B4A':'#FFC844';
+    };
+    im.src=url;
+    var th=$('#fichaThumb');th.src=url;th.hidden=false;$('#fichaIc').hidden=true;
+    $$('.foto-usuario').forEach(function(i){i.src=url});
+    document.body.classList.add('con-foto');
+  };
+  r.readAsDataURL(f);
+});
+
+/* ---- Monta tu pack (constructor en órbita) ---- */
+var sel=[],sum=$('#packSum'),ah=$('#packAh'),env=$('#packEnv'),pbtn=$('#packBtn'),ahorroEl=$('#packAhorro'),ultimoAhorro=0;
+function cuenta(el,desde,hasta){
+  if(reduce){el.textContent=eur(hasta);return;}
+  var t0=performance.now();
+  (function paso(t){var p=Math.min(1,(t-t0)/600),e=1-Math.pow(1-p,3);el.textContent=eur(desde+(hasta-desde)*e);if(p<1)requestAnimationFrame(paso);})(t0);
+}
+function pintaPack(){
+  var n=sel.length,total=sel.reduce(function(a,k){return a+PRECIOS[k]},0),pack=total*(1-(DTO[n]||0)),ahorro=total-pack;
+  pbtn.disabled=!n;ah.hidden=n<2;env.hidden=pack<ENVIO_GRATIS;
+  if(!n){sum.textContent='Elige uno para empezar.';return;}
+  var nombres=sel.map(function(k,i){return i?NOMBRE[k].toLowerCase():NOMBRE[k]}).join(' + ');
+  sum.textContent=(n===3?'Pack completo: la misma foto en tres regalos. ':'')+nombres+' = '+eur(total);
+  if(n>=2){$('#packPrecio').textContent=eur(pack);cuenta(ahorroEl,ultimoAhorro,ahorro);ultimoAhorro=ahorro;}else{ultimoAhorro=0;}
+}
+$$('.pk').forEach(function(b){
+  b.addEventListener('click',function(){
+    var k=b.dataset.k,i=sel.indexOf(k);
+    if(i<0){sel.push(k);b.classList.add('on');}else{sel.splice(i,1);b.classList.remove('on');}
+    b.setAttribute('aria-pressed',i<0);pintaPack();
+  });
+});
+pbtn.addEventListener('click',function(){
+  var total=sel.reduce(function(a,k){return a+PRECIOS[k]},0),pack=total*(1-(DTO[sel.length]||0));
+  abreFicha('Pack: '+sel.map(function(k){return NOMBRE[k].toLowerCase()}).join(' + ')+' · '+eur(pack));
+});
+
+/* ---- Buscador por destinatario y presupuesto (View Transitions si existen) ---- */
+function filtrar(){
+  var q=$$('#chipsQuien .chip[aria-pressed=true]').map(function(c){return c.dataset.q}),p=$$('#chipsPres .chip[aria-pressed=true]').map(function(c){return c.dataset.p});
+  var aplica=function(){
+    var vis=0;
+    $$('.tarj').forEach(function(t){
+      var tq=t.dataset.q.split(' '),tp=t.dataset.p.split(' ');
+      var ok=(!q.length||q.some(function(x){return tq.indexOf(x)>-1}))&&(!p.length||p.some(function(x){return tp.indexOf(x)>-1}));
+      t.hidden=!ok;if(ok)vis++;
+    });
+    $('#vacio').hidden=vis>0;
+  };
+  if(document.startViewTransition&&!reduce){document.startViewTransition(aplica);}else{aplica();}
+}
+
+/* ---- Formulario de empresas (simulado) ---- */
+$('#fEmp').addEventListener('submit',function(e){e.preventDefault();$('#empMsg').hidden=false;});
+
+/* ---- Universo Plutón: GSAP diferido, inicializado a una pantalla de distancia ---- */
+var uni=$('#universo');
+function cargaScript(src){return new Promise(function(ok,ko){var s=document.createElement('script');s.src=src;s.defer=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);})}
+function iniciaUniverso(){
+  if(uni.getBoundingClientRect().bottom<0)return; // ya pasó de largo: se queda en la versión estática
+  gsap.registerPlugin(ScrollTrigger);
+  uni.classList.add('uni--anim');
+  var arms=$$('.arm',uni),orbs=$$('.orb',uni),ang=[-90,30,150],orbita=0;
+  var R=parseFloat(getComputedStyle($('.uni-esc')).getPropertyValue('--R'));
+  var tl=gsap.timeline({defaults:{ease:'none'}});
+  tl.to('.uni-dark',{opacity:1,duration:15},0)
+    .to('.uni-st.lejos',{y:-20,duration:100},0)
+    .to('.uni-st.cerca',{y:-60,duration:100},0)
+    .fromTo('.pluto',{scale:0,opacity:0},{scale:1,opacity:1,duration:12},1)
+    .fromTo('.uni-h .w',{y:30,opacity:0},{y:0,opacity:1,duration:6,stagger:1.2},3)
+    .to('.pluto-foto',{opacity:1,duration:10},16)
+    .to('.uni-h',{opacity:0,y:-16,duration:5},19)
+    .fromTo('.uni-p[data-step="2"]',{opacity:0,y:20},{opacity:1,y:0,duration:5},21)
+    .to('.uni-p[data-step="2"]',{opacity:0,y:-16,duration:4},34);
+  arms.forEach(function(a,i){
+    tl.fromTo(a,{rotation:ang[i]-540},{rotation:ang[i],duration:18},15+i*2)
+      .fromTo(orbs[i],{x:620,rotation:-(ang[i]-540),opacity:0,scale:.7},{x:R,rotation:-ang[i],opacity:1,scale:.7,duration:18},15+i*2);
+  });
+  var ventanas=[[35,60],[60,80],[80,95]];
+  ventanas.forEach(function(v,k){
+    var t0=v[0],t1=v[1],d=t1-t0,rotObj=90-ang[k]; // gira la órbita para que el producto k quede delante (abajo)
+    var ini=orbita;orbita=rotObj;
+    arms.forEach(function(a,i){tl.to(a,{rotation:ang[i]+rotObj,duration:d*.3},t0);tl.to(orbs[i],{rotation:-(ang[i]+rotObj),duration:d*.3},t0);});
+    tl.to(orbs[k],{x:R*.6,scale:1.15,duration:d*.3},t0)
+      .to('.pluto-sombra',{opacity:1,duration:d*.3},t0)
+      .fromTo('.uni-p[data-step="'+(k+3)+'"]',{opacity:0,y:20},{opacity:1,y:0,duration:d*.2},t0+d*.25)
+      .to('.uni-p[data-step="'+(k+3)+'"]',{opacity:0,y:-16,duration:d*.15},t1-d*.2)
+      .to(orbs[k],{x:R,scale:.7,duration:d*.25},t1-d*.25)
+      .to('.pluto-sombra',{opacity:0,duration:d*.25},t1-d*.25);
+  });
+  tl.fromTo('.uni-fin',{opacity:0,y:20},{opacity:1,y:0,duration:5},95);
+  ScrollTrigger.create({trigger:uni,start:'top top',end:'bottom bottom',scrub:0.6,animation:tl});
+}
+if(!reduce && 'IntersectionObserver' in window){
+  addEventListener('load',function(){
+    var ob=new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting)return;ob.disconnect();
+      cargaScript('https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js')
+        .then(function(){return cargaScript('https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js')})
+        .then(iniciaUniverso).catch(function(){/* sin red: se queda la versión estática */});
+    },{rootMargin:'100% 0px'});
+    ob.observe(uni);
+  });
+}
+})();
+</script>
+<script src="../comun/catalogo-datos.js" defer></script>
+<script src="../comun/catalogo.js" defer></script>
+</body>
+</html>

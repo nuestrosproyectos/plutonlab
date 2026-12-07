@@ -1,0 +1,125 @@
+﻿url_vieja;url_nueva_shopify;tipo
+/;/;portada
+/catalogo;/collections/all;página
+/camisetas;/collections/camisetas;página
+/calcetines;/collections/calcetines;página
+/tazas-y-botellas;/collections/tazas-y-botellas;página
+/hogar-y-regalos;/collections/hogar;página
+/contacto;/pages/contacto;página
+/category/all-products;/collections/all;categoría (hoy da 404)
+/category/camisetas;/collections/camisetas;categoría (hoy da 404)
+/category/calcetines;/collections/calcetines;categoría (hoy da 404)
+/category/tazas;/collections/tazas-y-botellas;categoría (hoy da 404)
+/category/hogar;/collections/hogar;categoría (hoy da 404)
+/product-page/rock-con-lazo-rosa-1;/products/rock-con-lazo-rosa;producto · mantener
+/product-page/reloj-pared-sublimable;/products/reloj-pared-sublimable;producto · mantener
+/product-page/n10-reno-rockero-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/calcetines-mascota;/products/calcetines-mascota;producto · mantener
+/product-page/n06-pingüino-de-nieve-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/n07-capibara-noel-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/auriculares-coloridos-1;/products/auriculares-coloridos;producto · mantener
+/product-page/silueta-anime-1;/products/silueta-anime;producto · mantener
+/product-page/a07-santa-sin-frenos-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/a06-vaca-navideña-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/n03-gatito-de-nochebuena-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/chica-entre-libros-1;/products/chica-entre-libros;producto · mantener
+/product-page/dragón-gamer-1;/products/dragon-gamer;producto · mantener
+/product-page/taza-cuchara;/products/taza-cuchara;producto · mantener
+/product-page/calcetines-gym;/products/calcetines-gym;producto · mantener
+/product-page/taza-3d-ovejillas-musicales;/products/taza-3d-ovejillas-musicales;producto · mantener
+/product-page/cojín-personalizado-de-navidad-1;/collections/navidad-y-reyes;producto · revisar
+/product-page/botella-acero-inox-musical;/products/botella-acero-inox-musical;producto · mantener
+/product-page/calcetines-calavera-rosa;/products/calcetines-calavera-rosa;producto · mantener
+/product-page/n08-conejito-de-chocolate-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/grinch-mode-1;/collections/camisetas;producto · retirar
+/product-page/puzzle-personalizado-de-navidad-1;/collections/navidad-y-reyes;producto · revisar
+/product-page/a01-gato-de-navidad-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/gatos-y-gaming-1;/products/gatos-y-gaming;producto · mantener
+/product-page/calcetines-diseño-08-1;/products/calcetines-diseno-08;producto · mantener
+/product-page/read-lift-repeat-1;/products/read-lift-repeat;producto · mantener
+/product-page/mi-banda-favorita;/collections/tazas-y-botellas;producto · retirar
+/product-page/mando-arcoíris-1;/products/mando-arcoiris;producto · mantener
+/product-page/taza-cerámica-premium;/products/taza-ceramica-premium;producto · mantener
+/product-page/freedom-rocks-1;/products/freedom-rocks;producto · mantener
+/product-page/n09-pequeño-travieso-infantil;/collections/navidad-y-reyes;producto · retirar
+/product-page/meñique-prometido-1;/products/menique-prometido;producto · mantener
+/product-page/n05-unicornio-de-navidad-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/mickey-con-corona-1;/collections/camisetas;producto · retirar
+/product-page/calcetines-pareja-animada;/products/calcetines-pareja-animada;producto · mantener
+/product-page/modo-relax-1;/products/modo-relax;producto · mantener
+/product-page/camiseta-personalizada-de-navidad-1;/collections/navidad-y-reyes;producto · revisar
+/product-page/taza-graciosa-flork-café;/collections/tazas-y-botellas;producto · retirar
+/product-page/esqueleto-gamer-1;/products/esqueleto-gamer;producto · mantener
+/product-page/calcetines-diseño-06-1;/products/calcetines-diseno-06;producto · mantener
+/product-page/calcetines-diseño-07-1;/products/calcetines-diseno-07;producto · mantener
+/product-page/taza-bebida-favorita;/collections/tazas-y-botellas;producto · retirar
+/product-page/cuadro-cerámico-minimalista;/products/cuadro-ceramico-minimalista;producto · mantener
+/product-page/rock-n-roll-cat-1;/products/rock-n-roll-cat;producto · mantener
+/product-page/llavero-personalizado-sublimación;/products/llavero-personalizado-sublimacion;producto · mantener
+/product-page/taza-brown-sugar;/products/taza-brown-sugar;producto · mantener
+/product-page/rock-neón;/products/rock-neon;producto · mantener
+/product-page/caja-recuerdos-memorabilia;/products/caja-recuerdos-memorabilia;producto · mantener
+/product-page/stay-wild-moon-child-1;/products/stay-wild-moon-child;producto · mantener
+/product-page/taza-de-perritos-y-corazones;/products/taza-de-perritos-y-corazones;producto · mantener
+/product-page/taza-frase-motivadora;/products/taza-frase-motivadora;producto · mantener
+/product-page/a10-zorro-de-invierno-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/love-gamer;/products/love-gamer;producto · fusionar
+/product-page/n04-dino-navidad-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/gato-y-café-1;/products/gato-y-cafe;producto · mantener
+/product-page/taza-3d-pajarillos;/products/taza-3d-pajarillos;producto · mantener
+/product-page/cojín-decorativo-personalizado;/products/cojin-decorativo-personalizado;producto · mantener
+/product-page/gato-lunar-1;/products/gato-lunar;producto · mantener
+/product-page/botella-acero-inox-personalizada;/products/botella-acero-inox-personalizada;producto · mantener
+/product-page/calcetines-pop-art-psicodélicos;/products/calcetines-pop-art-psicodelicos;producto · mantener
+/product-page/taza-3d-love;/products/taza-3d-love;producto · mantener
+/product-page/pixel-gamer-niño-1;/collections/camisetas;producto · retirar
+/product-page/calcetines-florales;/products/calcetines-florales;producto · mantener
+/product-page/avión-entre-flores-1;/products/avion-entre-flores;producto · mantener
+/product-page/mousepad-ergonómico-textil;/products/mousepad-ergonomico-textil;producto · mantener
+/product-page/portarretratos-sublimado-madera;/products/portarretratos-sublimado-madera;producto · mantener
+/product-page/minimal-montaña-1;/collections/camisetas;producto · retirar
+/product-page/calcetines-dinosaurio-divertido;/products/calcetines-dinosaurio-divertido;producto · mantener
+/product-page/anime-colorido-1;/products/anime-colorido;producto · mantener
+/product-page/hey-girl-you-rock;/products/hey-girl-you-rock;producto · revisar
+/product-page/a09-navidad-rebelde-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/taza-cumpleaños;/products/taza-cumpleanos;producto · mantener
+/product-page/superheroínas-gamer-1;/collections/camisetas;producto · retirar
+/product-page/pareja-nupcial-1;/products/pareja-nupcial;producto · mantener
+/product-page/anime-bate-y-neón-1;/products/anime-bate-y-neon;producto · mantener
+/product-page/a08-galleta-baterista-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/anime-demonio-rojo-1;/products/anime-demonio-rojo;producto · revisar
+/product-page/a05-salchicha-de-luces-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/gato-rockero-sarcástico-1;/products/gato-rockero-sarcastico;producto · mantener
+/product-page/funny-face-mug;/products/funny-face-mug;producto · mantener
+/product-page/samurái-lunar-1;/products/samurai-lunar;producto · mantener
+/product-page/n01-reno-de-invierno-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/taza-banda-rock;/collections/tazas-y-botellas;producto · retirar
+/product-page/taza-anime;/collections/tazas-y-botellas;producto · retirar
+/product-page/a04-rock-hasta-navidad-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/botella-acero-inox-tu-nombre;/products/botella-acero-inox-tu-nombre;producto · mantener
+/product-page/n02-corgi-de-regalo-infantil;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/camiseta-infantil-personalizada-navidad;/products/camiseta-infantil-personalizada-navidad;producto · mantener
+/product-page/camiseta-adulta-personalizada-navidad;/products/camiseta-adulta-personalizada-navidad;producto · mantener
+/product-page/get-in-loser-1;/products/get-in-loser;producto · revisar
+/product-page/one-piece-dinámico-1;/collections/camisetas;producto · retirar
+/product-page/botella-acero-inox-beach-hair;/products/botella-acero-inox-beach-hair;producto · mantener
+/product-page/calcetines-graciosos;/products/calcetines-graciosos;producto · mantener
+/product-page/love-gamer-neón;/products/love-gamer-neon;producto · mantener
+/product-page/calcetines-planetarios;/products/calcetines-planetarios;producto · mantener
+/product-page/taza-con-mi-nombre-y-algo-más;/products/taza-con-mi-nombre-y-algo-mas;producto · mantener
+/product-page/primer-plano-de-perro-1;/products/primer-plano-de-perro;producto · mantener
+/product-page/no-sabía-qué-ponerme-1;/products/no-sabia-que-ponerme;producto · mantener
+/product-page/a03-santa-rock-adulto;/collections/navidad-y-reyes;producto · convertir en diseño
+/product-page/a02-espíritu-travieso-adulto;/collections/navidad-y-reyes;producto · retirar
+/product-page/taza-personalizada-de-navidad-1;/collections/navidad-y-reyes;producto · revisar
+/product-page/taza-mickey;/collections/tazas-y-botellas;producto · retirar
+/product-page/álbum-fotos-personalizado;/products/album-fotos-personalizado;producto · mantener
+/product-page/taza-vibrante-para-la-mejor-abuela;/products/taza-vibrante-para-la-mejor-abuela;producto · mantener
+/product-page/taza-san-valentin;/products/taza-san-valentin;producto · mantener
+/product-page/taza-to-school;/products/taza-to-school;producto · mantener
+/product-page/taza-serie-favorita;/collections/tazas-y-botellas;producto · retirar
+/product-page/taza-minie;/collections/tazas-y-botellas;producto · retirar
+/product-page/taza-recuerdo-nuestra-boda;/products/taza-recuerdo-nuestra-boda;producto · mantener
+/product-page/taza-hojas-otoño;/products/taza-hojas-otono;producto · mantener
+/product-page/teclado-arcoíris-1;/products/teclado-arcoiris;producto · mantener
+/product-page/taza-ositos-cariñositos;/collections/tazas-y-botellas;producto · retirar

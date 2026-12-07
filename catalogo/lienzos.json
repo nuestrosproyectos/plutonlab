@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "fecha": "2026-12-07",
+  "aviso": "Medidas orientativas: Juan las confirma con sus plantillas. Costes solo donde hay fuente.",
+  "lienzos": [
+    {
+      "id": "camiseta-adulto",
+      "tipo": "camiseta",
+      "nombre": "Camiseta adulto",
+      "estado": "activo",
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [
+        "blanco",
+        "rosa",
+        "azul cielo",
+        "verde menta",
+        "amarillo",
+        "lila",
+        "melocotón",
+        "gris"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 280,
+        "alto": 350,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1654,
+        "alto": 2067,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": "identidad/portada/categoria-camisetas.webp",
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": "falta precio de la camiseta en blanco; ¿añadir XXL?"
+    },
+    {
+      "id": "camiseta-nino",
+      "tipo": "camiseta",
+      "nombre": "Camiseta niño",
+      "estado": "activo",
+      "tallas": [
+        "2-4",
+        "4-6",
+        "6-8",
+        "8-10",
+        "10-12"
+      ],
+      "colores": [
+        "blanco",
+        "rosa",
+        "azul cielo",
+        "verde menta",
+        "amarillo",
+        "lila",
+        "melocotón",
+        "gris"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 200,
+        "alto": 250,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1181,
+        "alto": 1476,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "taza-325",
+      "tipo": "taza",
+      "nombre": "Taza blanca 325 ml",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 200,
+        "alto": 85,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1181,
+        "alto": 502,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": "identidad/portada/categoria-tazas-y-botellas.webp",
+      "coste_sin_imprimir_eur": 1.62,
+      "fuente_coste": "Brildor: taza 1,39 € + caja 0,23 € sin IVA (investigacion/mercado-espana.md)",
+      "notas": ""
+    },
+    {
+      "id": "taza-3d",
+      "tipo": "taza",
+      "nombre": "Taza 3D / con relieve",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 200,
+        "alto": 85,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1181,
+        "alto": 502,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": "hay 3 productos «Taza 3D»; confirmar qué artículo es"
+    },
+    {
+      "id": "taza-cuchara",
+      "tipo": "taza",
+      "nombre": "Taza con cuchara",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 200,
+        "alto": 85,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1181,
+        "alto": 502,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "botella-acero",
+      "tipo": "botella",
+      "nombre": "Botella de acero inoxidable",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 180,
+        "alto": 80,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1063,
+        "alto": 472,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": "confirmar capacidad"
+    },
+    {
+      "id": "calcetin",
+      "tipo": "calcetín",
+      "nombre": "Par de calcetines",
+      "estado": "activo",
+      "tallas": [
+        "talla única (confirmar)"
+      ],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 100,
+        "alto": 380,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 591,
+        "alto": 2244,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": "identidad/portada/categoria-calcetines.webp",
+      "coste_sin_imprimir_eur": 1.99,
+      "fuente_coste": "Brildor desde 1,99 € el par sin IVA (investigacion/mercado-espana.md)",
+      "notas": "medida por calcetín y por cara; se imprimen los dos"
+    },
+    {
+      "id": "cojin-40",
+      "tipo": "cojín",
+      "nombre": "Cojín 40 × 40 cm",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 380,
+        "alto": 380,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 2244,
+        "alto": 2244,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": "identidad/portada/categoria-hogar.webp",
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "puzzle",
+      "tipo": "puzzle",
+      "nombre": "Puzzle",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 270,
+        "alto": 190,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1594,
+        "alto": 1122,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": "confirmar tamaño y número de piezas"
+    },
+    {
+      "id": "llavero",
+      "tipo": "llavero",
+      "nombre": "Llavero",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 45,
+        "alto": 30,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 266,
+        "alto": 177,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "reloj-pared",
+      "tipo": "reloj",
+      "nombre": "Reloj de pared",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 280,
+        "alto": 280,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1654,
+        "alto": 1654,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "alfombrilla",
+      "tipo": "alfombrilla",
+      "nombre": "Alfombrilla de ratón",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 220,
+        "alto": 180,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1299,
+        "alto": 1063,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "portarretratos",
+      "tipo": "portarretratos",
+      "nombre": "Portarretratos de madera",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 150,
+        "alto": 200,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 886,
+        "alto": 1181,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "cuadro-ceramico",
+      "tipo": "cuadro",
+      "nombre": "Cuadro cerámico",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 150,
+        "alto": 200,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 886,
+        "alto": 1181,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "caja-recuerdos",
+      "tipo": "caja",
+      "nombre": "Caja de recuerdos (tapa)",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 200,
+        "alto": 200,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1181,
+        "alto": 1181,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "album",
+      "tipo": "álbum",
+      "nombre": "Álbum de fotos (portada)",
+      "estado": "activo",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 210,
+        "alto": 297,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1240,
+        "alto": 1754,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "ropa-interior",
+      "tipo": "ropa interior",
+      "nombre": "Calzoncillo / braga con foto",
+      "estado": "previsto",
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 250,
+        "alto": 300,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 1476,
+        "alto": 1772,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": "Super Socks vende calzoncillos con cara a ~23 £"
+    },
+    {
+      "id": "toalla",
+      "tipo": "toalla",
+      "nombre": "Toalla de playa/baño",
+      "estado": "previsto",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 700,
+        "alto": 1400,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 4134,
+        "alto": 8268,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "manta",
+      "tipo": "manta",
+      "nombre": "Manta de foto",
+      "estado": "previsto",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 1270,
+        "alto": 1520,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 7500,
+        "alto": 8976,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "delantal",
+      "tipo": "delantal",
+      "nombre": "Delantal",
+      "estado": "previsto",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 500,
+        "alto": 600,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 2953,
+        "alto": 3543,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    },
+    {
+      "id": "bolsa",
+      "tipo": "bolsa",
+      "nombre": "Bolsa de tela",
+      "estado": "previsto",
+      "tallas": [],
+      "colores": [
+        "blanco"
+      ],
+      "zona_imprimible_mm": {
+        "ancho": 350,
+        "alto": 400,
+        "confirmada": false
+      },
+      "resolucion_minima_px": {
+        "ancho": 2067,
+        "alto": 2362,
+        "ppp": 150
+      },
+      "material": "poliéster o con recubrimiento para sublimar",
+      "foto_base_vista_previa": null,
+      "coste_sin_imprimir_eur": null,
+      "fuente_coste": null,
+      "notas": ""
+    }
+  ]
+}

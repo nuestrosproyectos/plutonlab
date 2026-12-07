@@ -1,0 +1,9 @@
+{"html": "1/index.html", "seccion": "elige",
+ "vars": {"--pc-bg": "#121212", "--pc-card": "#1E1E1E", "--pc-ink": "#F5EBD8", "--pc-mute": "#ACACAC", "--pc-line": "#2c2c2c",
+          "--pc-accent": "#D4AF37", "--pc-accent-ink": "#121212", "--pc-foto": "#F3EEE4", "--pc-radius": "14px",
+          "--pc-titulo": "'Fraunces',Georgia,serif", "--pc-tabs-top": "92px"},
+ "menu": [["<li><a href=\"#elige\">Calcetines</a></li>", "<li><a href=\"#calcetines\">Calcetines</a></li>"],
+          ["<li><a href=\"#elige\">Tazas y botellas</a></li>", "<li><a href=\"#tazas\">Tazas y botellas</a></li>"],
+          ["<li><a href=\"#elige\">Camisetas</a></li>", "<li><a href=\"#camisetas\">Camisetas</a></li>"],
+          ["<li><a href=\"#elige\">Hogar</a></li>", "<li><a href=\"#hogar\">Hogar</a></li>"]],
+ "extra": [["<a href=\"#\" aria-disabled=\"true\">Ver regalos de Navidad</a>", "<a href=\"#navidad\">Ver regalos de Navidad</a>"]]}

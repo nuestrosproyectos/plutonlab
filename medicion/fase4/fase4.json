@@ -1,0 +1,499 @@
+{
+ "paginas_revisadas": 264,
+ "rotos": [
+  {
+   "url": "/collections/calcetines.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/calcetines-diseno-08.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/calcetines-gym.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/calcetines-calavera-rosa.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/camiseta-adulta-navidad.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/camiseta-infantil-navidad.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/teclado-arcoiris.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/no-sabia-que-ponerme.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/primer-plano-de-perro.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/samurai-lunar.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/love-gamer-neon.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/pareja-nupcial.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/gato-rockero-sarcastico.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/anime-bate-y-neon.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/anime-colorido.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/avion-entre-flores.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-con-tu-foto.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-hojas-otono.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-recuerdo-nuestra-boda.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-to-school.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-san-valentin.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-vibrante-para-la-mejor-abuela.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-con-mi-nombre-y-algo-mas.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/botella-acero-inox-tu-nombre.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/funny-face-mug.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-3d-love.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/portarretratos-sublimado-madera.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/cojin-decorativo-personalizado.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/caja-recuerdos-memorabilia.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/reloj-pared-sublimable.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/calcetines-mascota.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/gato-y-cafe.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/esqueleto-gamer.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/modo-relax.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/freedom-rocks.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/botella-acero-inox-personalizada.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-de-perritos-y-corazones.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/taza-brown-sugar.oembed",
+   "estado": 429
+  },
+  {
+   "url": "/products/botella-acero-inox-musical.oembed",
+   "estado": 429
+  }
+ ],
+ "externos": [
+  {
+   "url": "https://monorail-edge.shopifysvc.com",
+   "estado": 503
+  },
+  {
+   "url": "https://wa.me/34672856915",
+   "estado": 200
+  },
+  {
+   "url": "https://www.aepd.es",
+   "estado": 200
+  },
+  {
+   "url": "https://www.facebook.com/plutonlab.es/",
+   "estado": 400
+  },
+  {
+   "url": "https://www.instagram.com/plutonlab.es/",
+   "estado": 200
+  },
+  {
+   "url": "https://www.tiktok.com/@plutonlab.es",
+   "estado": 200
+  },
+  {
+   "url": "https://www.youtube.com/@plutonlab",
+   "estado": 200
+  }
+ ],
+ "velocidad": [
+  {
+   "pagina": "/",
+   "lcp_s": 5.4,
+   "elemento_lcp": "P.",
+   "peticiones": 73,
+   "peso_kb": 1212,
+   "errores_consola": [
+    "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors https://[tienda-de-prueba].myshopify.com https://[tienda-de-prueba].account.myshopify.com https://shopify"
+   ]
+  },
+  {
+   "pagina": "/collections/calcetines",
+   "lcp_s": 6.8,
+   "elemento_lcp": "IMG.",
+   "peticiones": 83,
+   "peso_kb": 1628,
+   "errores_consola": [
+    "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors https://[tienda-de-prueba].myshopify.com https://[tienda-de-prueba].account.myshopify.com https://shopify"
+   ]
+  },
+  {
+   "pagina": "/products/calcetines-con-tu-foto",
+   "lcp_s": 5.12,
+   "elemento_lcp": "IMG.size-full object-cover motion-safe:transition-transform ",
+   "peticiones": 77,
+   "peso_kb": 1156,
+   "errores_consola": [
+    "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors https://[tienda-de-prueba].myshopify.com https://[tienda-de-prueba].account.myshopify.com https://shopify"
+   ]
+  },
+  {
+   "pagina": "/collections/camisetas",
+   "lcp_s": 3.98,
+   "elemento_lcp": "IMG.",
+   "peticiones": 79,
+   "peso_kb": 1148,
+   "errores_consola": [
+    "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors https://[tienda-de-prueba].myshopify.com https://[tienda-de-prueba].account.myshopify.com https://shopify"
+   ]
+  }
+ ],
+ "todas": {
+  "/": 200,
+  "/collections/calcetines": 200,
+  "/collections/camisetas": 200,
+  "/collections/tazas-y-botellas": 200,
+  "/collections/hogar": 200,
+  "/pages/empresas": 200,
+  "/collections/navidad-y-reyes": 200,
+  "/collections/para-el": 200,
+  "/collections/para-ella": 200,
+  "/collections/para-papa": 200,
+  "/collections/para-mama": 200,
+  "/collections/parejas": 200,
+  "/collections/mascotas": 200,
+  "/collections/ninos": 200,
+  "/collections/packs": 200,
+  "/collections/despedidas-y-empresas": 200,
+  "/pages/como-funciona": 200,
+  "/pages/envios-y-plazos": 200,
+  "/pages/preguntas-frecuentes": 200,
+  "/pages/contacto": 200,
+  "/products/calcetines-con-tu-foto": 200,
+  "/products/calcetines-planetarios": 200,
+  "/products/calcetines-graciosos": 200,
+  "/products/calcetines-florales": 200,
+  "/products/calcetines-dinosaurio-divertido": 200,
+  "/products/calcetines-pop-art-psicodelicos": 200,
+  "/products/calcetines-pareja-animada": 200,
+  "/products/calcetines-diseno-06": 200,
+  "/products/calcetines-diseno-07": 200,
+  "/products/calcetines-diseno-08": 200,
+  "/products/calcetines-gym": 200,
+  "/products/calcetines-calavera-rosa": 200,
+  "/products/camiseta-adulta-navidad": 200,
+  "/products/camiseta-infantil-navidad": 200,
+  "/products/teclado-arcoiris": 200,
+  "/products/no-sabia-que-ponerme": 200,
+  "/products/primer-plano-de-perro": 200,
+  "/products/samurai-lunar": 200,
+  "/products/love-gamer-neon": 200,
+  "/products/pareja-nupcial": 200,
+  "/products/gato-rockero-sarcastico": 200,
+  "/products/anime-bate-y-neon": 200,
+  "/products/anime-colorido": 200,
+  "/products/avion-entre-flores": 200,
+  "/products/taza-con-tu-foto": 200,
+  "/products/taza-hojas-otono": 200,
+  "/products/taza-recuerdo-nuestra-boda": 200,
+  "/products/taza-to-school": 200,
+  "/products/taza-san-valentin": 200,
+  "/products/taza-vibrante-para-la-mejor-abuela": 200,
+  "/products/taza-con-mi-nombre-y-algo-mas": 200,
+  "/products/botella-acero-inox-tu-nombre": 200,
+  "/products/funny-face-mug": 200,
+  "/products/botella-acero-inox-beach-hair": 200,
+  "/products/taza-cumpleanos": 200,
+  "/products/taza-3d-love": 200,
+  "/products/album-fotos-personalizado": 200,
+  "/products/portarretratos-sublimado-madera": 200,
+  "/products/mousepad-ergonomico-textil": 200,
+  "/products/cojin-decorativo-personalizado": 200,
+  "/products/llavero-personalizado-sublimacion": 200,
+  "/products/caja-recuerdos-memorabilia": 200,
+  "/products/cuadro-ceramico-minimalista": 200,
+  "/products/reloj-pared-sublimable": 200,
+  "/products/pack-regalo-misma-foto": 200,
+  "/pages/privacidad": 200,
+  "/pages/aviso-legal": 200,
+  "/pages/cookies": 200,
+  "/pages/condiciones-de-venta": 200,
+  "/pages/devoluciones": 200,
+  "/pages/politica-de-envios": 200,
+  "/collections/calcetines.atom": 200,
+  "/collections/calcetines.oembed": 429,
+  "/products/calcetines-mascota": 200,
+  "/collections/camisetas.atom": 200,
+  "/collections/camisetas.oembed": 200,
+  "/products/stay-wild-moon-child": 200,
+  "/products/gato-y-cafe": 200,
+  "/products/rock-n-roll-cat": 200,
+  "/products/esqueleto-gamer": 200,
+  "/products/rock-neon": 200,
+  "/products/modo-relax": 200,
+  "/products/read-lift-repeat": 200,
+  "/products/mando-arcoiris": 200,
+  "/products/menique-prometido": 200,
+  "/products/gatos-y-gaming": 200,
+  "/products/freedom-rocks": 200,
+  "/products/dragon-gamer": 200,
+  "/collections/tazas-y-botellas.atom": 200,
+  "/collections/tazas-y-botellas.oembed": 200,
+  "/products/botella-acero-inox-personalizada": 200,
+  "/products/taza-3d-pajarillos": 200,
+  "/products/taza-de-perritos-y-corazones": 200,
+  "/products/taza-frase-motivadora": 200,
+  "/products/taza-brown-sugar": 200,
+  "/products/taza-ceramica-premium": 200,
+  "/products/botella-acero-inox-musical": 200,
+  "/products/taza-cuchara": 200,
+  "/products/taza-3d-ovejillas-musicales": 200,
+  "/collections/hogar.atom": 200,
+  "/collections/hogar.oembed": 200,
+  "/collections/navidad-y-reyes.atom": 200,
+  "/collections/navidad-y-reyes.oembed": 200,
+  "/collections/para-el.atom": 200,
+  "/collections/para-el.oembed": 200,
+  "/collections/para-ella.atom": 200,
+  "/collections/para-ella.oembed": 200,
+  "/products/chica-entre-libros": 200,
+  "/products/rock-con-lazo-rosa": 200,
+  "/collections/para-papa.atom": 200,
+  "/collections/para-papa.oembed": 200,
+  "/collections/para-mama.atom": 200,
+  "/collections/para-mama.oembed": 200,
+  "/collections/parejas.atom": 200,
+  "/collections/parejas.oembed": 200,
+  "/collections/mascotas.atom": 200,
+  "/collections/mascotas.oembed": 200,
+  "/collections/ninos.atom": 200,
+  "/collections/ninos.oembed": 200,
+  "/products/silueta-anime": 200,
+  "/collections/packs.atom": 200,
+  "/collections/packs.oembed": 200,
+  "/collections/despedidas-y-empresas.atom": 200,
+  "/collections/despedidas-y-empresas.oembed": 200,
+  "/buy/59671935648075:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-con-tu-foto.oembed": 200,
+  "/buy/59671932141899:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-planetarios.oembed": 200,
+  "/buy/59671916478795:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-graciosos.oembed": 200,
+  "/buy/59671914742091:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-florales.oembed": 200,
+  "/buy/59671915233611:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-dinosaurio-divertido.oembed": 200,
+  "/buy/59671914611019:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-pop-art-psicodelicos.oembed": 200,
+  "/buy/59671898161483:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-pareja-animada.oembed": 200,
+  "/buy/59671898653003:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-diseno-06.oembed": 200,
+  "/buy/59671898718539:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-diseno-07.oembed": 200,
+  "/buy/59671887741259:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-diseno-08.oembed": 429,
+  "/buy/59671886561611:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-gym.oembed": 429,
+  "/buy/59671886659915:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-calavera-rosa.oembed": 429,
+  "/buy/59671934730571:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/camiseta-adulta-navidad.oembed": 429,
+  "/buy/59671935353163:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/camiseta-infantil-navidad.oembed": 429,
+  "/buy/59671934599499:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/teclado-arcoiris.oembed": 429,
+  "/buy/59671932371275:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/no-sabia-que-ponerme.oembed": 429,
+  "/buy/59671932240203:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/primer-plano-de-perro.oembed": 429,
+  "/buy/59671916085579:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/samurai-lunar.oembed": 429,
+  "/buy/59671916511563:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/love-gamer-neon.oembed": 429,
+  "/buy/59671915462987:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/pareja-nupcial.oembed": 429,
+  "/buy/59671915757899:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/gato-rockero-sarcastico.oembed": 429,
+  "/buy/59671915594059:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/anime-bate-y-neon.oembed": 429,
+  "/buy/59671915299147:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/anime-colorido.oembed": 429,
+  "/buy/59671914774859:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/avion-entre-flores.oembed": 429,
+  "/buy/59671935779147:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-con-tu-foto.oembed": 429,
+  "/buy/59671934566731:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-hojas-otono.oembed": 429,
+  "/buy/59671932928331:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-recuerdo-nuestra-boda.oembed": 429,
+  "/buy/59671932895563:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-to-school.oembed": 429,
+  "/buy/59671932862795:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-san-valentin.oembed": 429,
+  "/buy/59671932567883:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-vibrante-para-la-mejor-abuela.oembed": 429,
+  "/buy/59671932207435:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-con-mi-nombre-y-algo-mas.oembed": 429,
+  "/buy/59671916216651:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/botella-acero-inox-tu-nombre.oembed": 429,
+  "/buy/59671916052811:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/funny-face-mug.oembed": 429,
+  "/buy/59671916446027:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/botella-acero-inox-beach-hair.oembed": 200,
+  "/buy/59671915430219:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-cumpleanos.oembed": 200,
+  "/buy/59671914676555:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-3d-love.oembed": 429,
+  "/buy/59671932535115:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/album-fotos-personalizado.oembed": 200,
+  "/buy/59671914971467:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/portarretratos-sublimado-madera.oembed": 429,
+  "/buy/59671914905931:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/mousepad-ergonomico-textil.oembed": 200,
+  "/buy/59671900422475:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/cojin-decorativo-personalizado.oembed": 429,
+  "/buy/59671899177291:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/llavero-personalizado-sublimacion.oembed": 200,
+  "/buy/59671899373899:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/caja-recuerdos-memorabilia.oembed": 429,
+  "/buy/59671898751307:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/cuadro-ceramico-minimalista.oembed": 200,
+  "/buy/59671877058891:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/reloj-pared-sublimable.oembed": 429,
+  "/buy/59671935844683:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/pack-regalo-misma-foto.oembed": 200,
+  "/buy/59671877091659:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/calcetines-mascota.oembed": 429,
+  "/buy/59671899439435:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/stay-wild-moon-child.oembed": 200,
+  "/buy/59671899767115:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/gato-y-cafe.oembed": 429,
+  "/buy/59671898849611:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/rock-n-roll-cat.oembed": 200,
+  "/buy/59671898325323:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/esqueleto-gamer.oembed": 429,
+  "/buy/59671899242827:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/rock-neon.oembed": 200,
+  "/buy/59671898194251:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/modo-relax.oembed": 429,
+  "/buy/59671887774027:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/read-lift-repeat.oembed": 200,
+  "/buy/59671887937867:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/mando-arcoiris.oembed": 200,
+  "/buy/59671888396619:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/menique-prometido.oembed": 200,
+  "/buy/59671886758219:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/gatos-y-gaming.oembed": 200,
+  "/buy/59671888265547:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/freedom-rocks.oembed": 429,
+  "/buy/59671877747019:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/dragon-gamer.oembed": 200,
+  "/buy/59671900455243:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/botella-acero-inox-personalizada.oembed": 429,
+  "/buy/59671900389707:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-3d-pajarillos.oembed": 200,
+  "/buy/59671899701579:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-de-perritos-y-corazones.oembed": 429,
+  "/buy/59671899734347:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-frase-motivadora.oembed": 200,
+  "/buy/59671899210059:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-brown-sugar.oembed": 429,
+  "/buy/59671888068939:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-ceramica-premium.oembed": 200,
+  "/buy/59671886627147:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/botella-acero-inox-musical.oembed": 429,
+  "/buy/59671886528843:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-cuchara.oembed": 200,
+  "/buy/59671886594379:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/taza-3d-ovejillas-musicales.oembed": 200,
+  "/buy/59671877386571:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/chica-entre-libros.oembed": 200,
+  "/buy/59671876895051:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/rock-con-lazo-rosa.oembed": 200,
+  "/buy/59671877189963:1?ucp/version=2026-08-25&context/language=en&context/address_country=ES": 200,
+  "/products/silueta-anime.oembed": 200
+ }
+}

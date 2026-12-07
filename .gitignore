@@ -1,0 +1,10 @@
+# Archivos que NO se guardan en el historial
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+__pycache__/
+node_modules/
+.env
+.env.*

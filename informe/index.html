@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio Plutón Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE trabajo: informe de estudio para el dueño, claro y directo
+   IDEA el parte de un médico de tiendas: diagnóstico arriba, constantes, tratamiento por fases
+   PICTURE regla de precios: dónde cae cada producto de Plutón Lab frente a la competencia
+   COLOUR banda azul cielo, blanco, tinta #10223a, naranja para lo urgente; noche #0b1726
+   TYPE Outfit 600 para títulos + Inter para texto
+   LAYOUT banda con hallazgo y cifras; debajo gráfico de precios + peso; luego secciones a ancho completo */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f0f8);--sky:light-dark(#4fb3e8,#1d5f8a);--skyink:light-dark(#0b2236,#f2f8fd);--org:#ff7a1a;--mute:light-dark(#4c5d72,#9fb2c6);--line:light-dark(#d5e2ee,#24384f);--panel:light-dark(#f2f8fc,#112238);--ok:light-dark(#1d8a4a,#4cc983);--warn:light-dark(#b86b00,#ffb347);--bad:light-dark(#c9341a,#ff6b4a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.4vw,48px);font-weight:700;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(24px,3vw,32px);font-weight:600;margin-bottom:14px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:var(--skyink)}
+.top .lead{font-size:18px;max-width:62ch;margin-top:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:12px;margin-top:26px}
+.kpi{background:color-mix(in srgb,var(--skyink) 9%,transparent);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font:700 clamp(28px,3.4vw,38px)/1 Outfit,sans-serif;white-space:nowrap}
+.kpi span{font-size:14px;display:block;margin-top:6px}
+.kpi.hot b{color:light-dark(#b23a00,#ffb27a)}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.nav a{color:inherit;font-size:14px;padding:6px 12px;border-radius:99px;background:color-mix(in srgb,var(--skyink) 12%,transparent);text-decoration:none}
+.nav a:hover{background:color-mix(in srgb,var(--skyink) 22%,transparent)}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:13px;color:var(--mute)}
+.rule{border-top:1px solid var(--line)}
+/* regla de precios */
+.prod{margin:18px 0 6px}
+.prod .lab{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:600}
+.prod .lab em{font-style:normal;font-weight:500;color:var(--mute);white-space:nowrap}
+.track{position:relative;height:42px;margin-top:6px}
+.track .axis{position:absolute;left:0;right:0;top:20px;height:2px;background:var(--line)}
+.track .rng{position:absolute;top:13px;height:16px;border-radius:8px;background:color-mix(in srgb,var(--sky) 55%,transparent)}
+.track .me{position:absolute;top:6px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:var(--org);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--org)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:6px;margin-top:10px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:5px;margin-right:6px;vertical-align:middle}
+/* barras de peso */
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;margin:10px 0;font-size:14px}
+.bar .t{height:18px;border-radius:4px;background:var(--line)}
+.bar .t div{height:100%;border-radius:4px}
+.bar .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+/* tablas */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:baseline}
+.r{background:var(--bad)}.a{background:var(--warn)}.g{background:var(--ok)}
+/* fases */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:10px}
+.ph{padding:16px 16px 18px;border-left:4px solid var(--sky);background:var(--panel)}
+.ph:first-child{border-left-color:var(--org)}
+.ph small{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.ph ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.ph li{margin-bottom:4px}
+@media(max-width:1000px){.phases{grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px}}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:22px}
+.cases div{border-top:3px solid var(--sky);padding-top:12px}
+.cases .star{border-top-color:var(--org)}
+ol.lessons{padding-left:22px}
+ol.lessons li{margin-bottom:8px}
+.ask{background:var(--panel);border-left:4px solid var(--org);padding:18px 20px;border-radius:0 10px 10px 0}
+code{font-size:14px;overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none;max-width:40%}.bar{grid-template-columns:7em minmax(0,1fr) 4.6em}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+ <div class="wrap">
+  <h1>Plutón Lab hoy no puede vender: primero hay que arreglar la tienda</h1>
+  <p class="lead">Las fichas de producto dan error, no se ven los precios y todo acaba en WhatsApp. Cuando eso esté arreglado, el camino es el de las tiendas británicas de calcetines con foto: un producto estrella, packs, fecha de entrega clara y reseñas reales.</p>
+  <div class="kpis">
+   <div class="kpi hot"><b>60 de 60</b><span>fichas de producto probadas dan «página no encontrada»</span></div>
+   <div class="kpi hot"><b>8,2 MB</b><span>pesa la portada (lo normal: menos de 2 MB)</span></div>
+   <div class="kpi"><b>207</b><span>archivos descarga para abrirse; 156 son programas</span></div>
+   <div class="kpi hot"><b>0</b><span>píxeles de anuncios (ni Meta, ni TikTok, ni Google)</span></div>
+   <div class="kpi"><b>432 M€</b><span>venta online de regalos en España en 2025, +82 %</span></div>
+  </div>
+  <nav class="nav">
+   <a href="#fallos">Fallos</a><a href="#precios">Precios</a><a href="#mercado">Mercado</a><a href="#reino-unido">Caso Reino Unido</a><a href="#plan">Plan</a><a href="#equipo">Agentes y habilidades</a><a href="#decidir">Qué decides tú</a>
+  </nav>
+  <p class="note" style="color:inherit;opacity:.85;margin-top:14px">Revisión hecha el 7 de diciembre de 2026 en Chrome, como un cliente, sin tocar nada de la web.</p>
+ </div>
+</header>
+
+<section class="band" id="precios">
+ <div class="wrap two">
+  <div>
+   <h2>La camiseta es la más cara del mercado y los calcetines, los más baratos</h2>
+   <p>Franja de precios de la competencia española (azul) y precio de Plutón Lab (punto naranja). Precios mirados en sus webs el 7/12/2026, en plena campaña de Navidad.</p>
+   <div id="ruler"></div>
+   <div class="ticks"><span>0 €</span><span>5 €</span><span>10 €</span><span>15 €</span><span>20 €</span></div>
+   <div class="legend"><span><i style="background:color-mix(in srgb,var(--sky) 55%,transparent)"></i>Competencia (de la más barata a la más cara)</span><span><i style="background:var(--org)"></i>Plutón Lab</span></div>
+   <p class="note" style="margin-top:12px">Competencia: taza de Personalizatufunda (4,95 €) a Hofmann (13,99 €); camiseta de laTostadora (13,90 €) a El Corte Inglés (15,90 €); calcetín con cara de Wanapix (10,95 €) a RegaloOriginal (14 €). Super Socks (Reino Unido) cobra 18,99 £.</p>
+  </div>
+  <div>
+   <h2>El peso no es de las fotos, es de Wix</h2>
+   <p>Lo que descarga el móvil al abrir la portada, frente a lo razonable para una tienda.</p>
+   <div id="bars"></div>
+   <p class="note">Las fotos están bien (175 KB, ya en WebP). Lo que pesa son ~150 archivos de la plataforma Wix, librerías de animación y la grabación de visitas. Arreglando lo que Wix deja se gana un 20-30 %; para cargar 3-5 veces más rápido hay que cambiar de plataforma.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band rule" id="fallos">
+ <div class="wrap">
+  <h2>Siete fallos que frenan las ventas, por orden de urgencia</h2>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>Fallo</th><th>Cómo lo he comprobado</th><th>Qué provoca</th></tr></thead>
+   <tbody id="faults"></tbody>
+  </table>
+  </div>
+  <p class="note" style="margin-top:12px">Lo que está bien: el gancho «Crea regalos únicos con tus fotos y frases», fotos de producto bonitas y ligeras, colecciones de Navidad, formulario de pedidos al por mayor y WhatsApp siempre a mano.</p>
+ </div>
+</section>
+
+<section class="band rule" id="mercado">
+ <div class="wrap two">
+  <div>
+   <h2>El mercado crece, pero los anuncios no salen a cuenta con pedidos de 10 €</h2>
+   <div class="scroll">
+   <table>
+    <thead><tr><th>Dato</th><th style="text-align:right">Cifra</th></tr></thead>
+    <tbody id="market"></tbody>
+   </table>
+   </div>
+   <p class="note" style="margin-top:10px">No hay una cifra oficial del mercado de personalizados en España; las que circulan (1.500-1.600 M€) salen de una encuesta de 2020. Fuentes con enlace en <code>investigacion/mercado-espana.md</code>.</p>
+  </div>
+  <div>
+   <h3>Qué significa para Plutón Lab</h3>
+   <ol class="lessons">
+    <li><b>Imprimir en casa es la ventaja.</b> Un calcetín sin imprimir cuesta 1,99 € y una taza 1,39 € (Brildor). Por encargo a Printful, 8,95 € y 5,60 €: con Printful, vender calcetines a 10 € da pérdidas.</li>
+    <li><b>Hay que subir el pedido medio a más de 35 €.</b> Una compra por anuncio de Meta cuesta de media unos 39 $ (en diciembre unos 72 $). Con packs, regalo combinado, empresas y despedidas sí sale.</li>
+    <li><b>La Navidad lo es casi todo</b> (75 % del gasto en 2020). Fecha límite visible y campaña de Reyes ya.</li>
+    <li><b>TikTok Shop ya tiene más de 21.000 vendedores en España.</b> El canal está vivo; hay que medirlo con su píxel.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band rule" id="reino-unido">
+ <div class="wrap">
+  <h2>El caso de los calcetines en Reino Unido: hay cuatro, y dos se pueden copiar</h2>
+  <div class="cases" id="cases"></div>
+  <h3 style="margin-top:28px">Cinco lecciones que se pueden aplicar mañana</h3>
+  <ol class="lessons">
+   <li>Un producto estrella en portada, «Tu foto en unos calcetines», con un solo precio.</li>
+   <li>Hora de corte visible: «Pide antes de las 12:00 y sale hoy», y la fecha límite para Reyes.</li>
+   <li>Reseñas reales con foto de clientes desde el primer pedido; nunca estrellas vacías ni opiniones inventadas.</li>
+   <li>La misma foto en calcetín, taza y camiseta vendida como pack, con envío gratis a partir de dos artículos.</li>
+   <li>Calendario de fechas de regalo y estar también en Etsy y Amazon Handmade, como Solesmith.</li>
+  </ol>
+  <p class="note">Sin verificar: la facturación de Super Socks y Solesmith, y que Super Socks se hiciera viral en TikTok. El millón de libras de Stand4 solo aparece en un agregador. Detalle en <code>investigacion/caso-calcetines-uk.md</code>.</p>
+ </div>
+</section>
+
+<section class="band rule" id="plan">
+ <div class="wrap">
+  <h2>El plan: cinco fases, la primera en uno o dos días</h2>
+  <div class="phases" id="phases"></div>
+  <p class="note" style="margin-top:12px">Todo está escrito en el prompt maestro <code>02-PROMPT-mejora-web.md</code>: se pega en Claude Code abierto en la carpeta del proyecto y va fase a fase, pidiendo tu OK antes de tocar nada.</p>
+ </div>
+</section>
+
+<section class="band rule" id="equipo">
+ <div class="wrap">
+  <h2>Cinco agentes nuevos y las habilidades que ya tenemos</h2>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>Agente</th><th>Qué hace</th><th>Habilidades que usa</th></tr></thead>
+   <tbody id="agents"></tbody>
+  </table>
+  </div>
+  <p class="note" style="margin-top:10px">Además, para el rediseño se pueden reutilizar los agentes de la fábrica de webs (especialista de sector, copywriter, productor de medios con Higgsfield y crítico de calidad) y el conector de Shopify para montar una vista previa de la tienda sin coste.</p>
+ </div>
+</section>
+
+<section class="band rule" id="decidir">
+ <div class="wrap two">
+  <div class="ask">
+   <h2>Lo que necesito de ti para empezar</h2>
+   <p><b>¿Tienes acceso al panel de Wix de plutonlab.es</b> (o es de un cliente)? Con acceso, la Fase 1 se hace en tu Chrome en uno o dos días: arreglar fichas, precios, carrito, legales y píxeles.</p>
+   <p>Después habrá que decidir, con números delante, si se sigue en Wix o se pasa a Shopify con un configurador de foto.</p>
+  </div>
+  <div>
+   <h3>Riesgos legales que conviene quitar ya</h3>
+   <p><b>Marcas ajenas:</b> hay diseños de One Piece, Mickey, Grinch y Flork. Sin licencia no se pueden vender (Ley 17/2001 de Marcas, art. 34).</p>
+   <p><b>Devoluciones:</b> lo personalizado no tiene los 14 días de devolución (art. 103.c TRLGDCU), pero hay que avisarlo antes de la compra (art. 97.1.m) y la garantía por defectos sigue (art. 120).</p>
+   <p><b>Cookies:</b> la web graba las visitas y no he visto aviso de cookies.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band rule">
+ <div class="wrap">
+  <p>Carpeta del proyecto: <code>C:\Users\tradu\Documents\PlutonLab</code> · auditoría, prompt maestro, estudio de mercado, caso de Reino Unido y agentes. La medición oficial de Google (PageSpeed) estaba sin cupo el 7/12; queda pendiente repetirla.</p>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MAX=20;
+const prices=[
+ {n:'Taza personalizada',lo:4.95,hi:13.99,me:13,t:'Plutón Lab ~13 €: franja alta'},
+ {n:'Camiseta personalizada',lo:13.90,hi:15.90,me:17.5,t:'Plutón Lab 17,50 €: la más cara'},
+ {n:'Calcetines con foto',lo:10.95,hi:14,me:10,t:'Plutón Lab ~10 €: por debajo de todos'}
+];
+document.getElementById('ruler').innerHTML=prices.map(p=>`<div class="prod"><div class="lab"><span>${esc(p.n)}</span><em>${esc(p.t)}</em></div><div class="track" role="img" aria-label="${esc(p.n)}: competencia de ${p.lo} a ${p.hi} euros; Plutón Lab ${p.me} euros"><div class="axis"></div><div class="rng" style="left:${p.lo/MAX*100}%;width:${(p.hi-p.lo)/MAX*100}%"></div><div class="me" style="left:${p.me/MAX*100}%"></div></div></div>`).join('');
+const w=[
+ {n:'Peso total',v:8.2,ok:2,u:'MB'},
+ {n:'Programas',v:3.6,ok:0.5,u:'MB'},
+ {n:'Código HTML',v:2.3,ok:0.15,u:'MB'},
+ {n:'Fotos',v:0.175,ok:1,u:'MB'}
+];
+const top=Math.max(...w.map(x=>x.v));
+document.getElementById('bars').innerHTML=w.map(x=>{const c=x.v>x.ok?'var(--bad)':'var(--ok)';const f=x.v.toLocaleString('es-ES',{maximumFractionDigits:2});const o=x.ok.toLocaleString('es-ES');return `<div class="bar"><span>${esc(x.n)}</span><div class="t"><div style="width:${Math.max(x.v/top*100,1.5)}%;background:${c}"></div></div><span class="v">${f} ${x.u}</span></div><div class="bar" style="margin-top:-6px"><span class="note">razonable</span><div class="t" style="background:none"><div style="width:${x.ok/top*100}%;background:var(--line)"></div></div><span class="v note">${o} ${x.u}</span></div>`}).join('');
+const faults=[
+ ['r','Las fichas de producto dan error 404','Los 12 calcetines, 4 camisetas y 60 de las 112 fichas del mapa del sitio, abiertas una a una','Nadie puede comprar un producto concreto; Google guarda 112 enlaces muertos'],
+ ['r','No se ven los precios en las categorías','El precio está en el código (17,50 €, 13 €, 10 €) pero no en pantalla','La gente no compra lo que no sabe cuánto cuesta'],
+ ['r','«Consultar WhatsApp» tapa las fotos y sustituye a la compra','Página de camisetas','Cada venta es una conversación a mano: no escala'],
+ ['r','«Te explicamos las opciones de pago antes de confirmar»','Portada, bloque «Pago seguro»','Parece que no se puede pagar online'],
+ ['a','Sin enlaces legales ni aviso de cookies, y se graban las visitas','Pie de página y peticiones a Visitor Analytics','Obligatorio por ley en una tienda; resta confianza'],
+ ['a','Sin píxeles ni datos para Google (descripción, imagen al compartir, precio)','Código de la portada','No se pueden hacer anuncios que aprendan ni medir qué red vende'],
+ ['a','Estrellas vacías, reseñas sin comprobar, sin plazo ni precio de envío','Tarjetas de producto y portada','Falta lo que da confianza para comprar a una tienda pequeña']
+];
+document.getElementById('faults').innerHTML=faults.map(f=>`<tr><td data-l="Fallo"><span class="dot ${f[0]}"></span><b>${esc(f[1])}</b></td><td data-l="Prueba">${esc(f[2])}</td><td data-l="Efecto">${esc(f[3])}</td></tr>`).join('');
+const market=[
+ ['Venta online de artículos de regalo, España 2025','~432 M€ (+82 %)'],
+ ['Crecimiento de personalizados en Europa','7-8 % al año'],
+ ['Crecimiento del print-on-demand','~23 % al año'],
+ ['Gasto de Navidad en personalizados (encuesta 2020)','75 %'],
+ ['Gasto por persona en regalos de Navidad y Reyes (OCU)','370 €'],
+ ['Coste medio de una compra por anuncio de Meta','~39 $ (dic. ~72 $)'],
+ ['Comisión de Etsy en una venta de 25 €','~3,30 €'],
+ ['Comisión de Amazon Handmade','15 %']
+];
+document.getElementById('market').innerHTML=market.map(m=>`<tr><td>${esc(m[0])}</td><td class="n">${esc(m[1])}</td></tr>`).join('');
+const cases=[
+ ['star','Super Socks','El más parecido','«Tu cara en unos calcetines». Dice haber vendido más de 500.000 calcetines (dato suyo). 6.714 reseñas en Trustpilot con 4,4. 18,99 £ el par, entrega al día siguiente si pides antes de las 13:00 y puesto en Selfridges.'],
+ ['star','Solesmith','El más copiable','Lauren Dorling, 2014, empezó en una habitación de casa. Más de 75.000 clientes en 2017. Imprime bajo pedido calcetines lisos comprados fuera. Vende en Not On The High Street, John Lewis y Next; envío gratis desde 30 £.'],
+ ['','Stand4 Socks','El de los titulares','Josh Turner, Mánchester, 2015. Un titular habla de 1 millón de libras vendiendo en eBay desde el cobertizo de su madre (a medio verificar). Dona un par por cada par vendido y crece con pedidos de empresa.'],
+ ['','London Sock Company','El de las cifras','Calcetines elegantes, no personalizados. 1,2 M£ en 2017 y 2,2 M£ en 2018 según su campaña de inversión; la suscripción es cerca del 25 % del negocio.']
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<div class="${c[0]}"><h3>${esc(c[1])}</h3><p class="note" style="margin-bottom:6px">${esc(c[2])}</p><p style="font-size:15px">${esc(c[3])}</p></div>`).join('');
+const phases=[
+ ['Fase 1 · 1-2 días','Apagar el fuego',['Fichas sin error y botón de compra','Precios visibles','Pago online','Legales y cookies','Píxeles Meta, TikTok y Google','Quitar lo que pesa']],
+ ['Fase 2 · 1 semana','Plataforma y oferta',['Wix arreglado o Shopify, con números','Calcetín con foto 12,95-14,95 €','Packs y regalo combinado','Envío gratis desde ~35 €']],
+ ['Fase 3 · 2 semanas','Rediseño para vender',['Configurador «sube tu foto»','Ficha con fecha de llegada','Páginas por ocasión','Objetivo: menos de 2,5 s en móvil']],
+ ['Fase 4 · continuo','Traer ventas',['Reels y TikTok a diario','Etsy y Amazon Handmade','Empresas y despedidas','Anuncios pequeños de prueba']],
+ ['Fase 5 · cada semana','Medir y mejorar',['Ventas por red y producto','Reseñas tras cada pedido','Competencia una vez al mes']]
+];
+document.getElementById('phases').innerHTML=phases.map(p=>`<div class="ph"><small>${esc(p[0])}</small><h3>${esc(p[1])}</h3><ul>${p[2].map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+const agents=[
+ ['tecnico-tienda-pluton','Arregla y comprueba la tienda: fichas, precios, carrito, legales, píxeles y velocidad','web-perf, schema, seo-technical'],
+ ['disenador-tienda-pluton','Rediseña portada y ficha para vender desde el móvil, con configurador de foto','renovador-webs, cro, copywriting, design-taste-frontend'],
+ ['creador-contenido-pluton','Calendario y guiones de Reels/TikTok, textos de anuncios y medios con IA','creador-de-shorts, analizador-youtube, campaign-plan, anuncios Meta y TikTok'],
+ ['vigia-competencia-pluton','Cada mes: precios, ofertas y vídeos de la competencia, con 3 movimientos','competitive-brief, seo-competitor'],
+ ['critico-tienda-pluton','Hace de cliente exigente en el móvil y pone nota; menos de 8 vuelve atrás','web-design-reviewer, cro']
+];
+document.getElementById('agents').innerHTML=agents.map(a=>`<tr><td data-l="Agente"><code>${esc(a[0])}</code></td><td data-l="Qué hace">${esc(a[1])}</td><td data-l="Habilidades">${esc(a[2])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

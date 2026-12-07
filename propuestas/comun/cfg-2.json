@@ -1,0 +1,10 @@
+{"html": "2/index.html", "seccion": "regalar",
+ "vars": {"--pc-bg": "transparent", "--pc-card": "#FFFFFF", "--pc-ink": "#1B1A17", "--pc-mute": "rgba(27,26,23,.68)", "--pc-line": "#E6DCCB",
+          "--pc-accent": "#1B1A17", "--pc-accent-ink": "#FAF6EF", "--pc-foto": "#F3EEE4", "--pc-radius": "18px",
+          "--pc-titulo": "'Instrument Serif',Georgia,serif", "--pc-tabs-top": "92px"},
+ "menu": [["<a href=\"#regalar\">Calcetines</a>", "<a href=\"#calcetines\">Calcetines</a>"],
+          ["<a href=\"#regalar\">Tazas y botellas</a>", "<a href=\"#tazas\">Tazas y botellas</a>"],
+          ["<a href=\"#regalar\">Camisetas</a>", "<a href=\"#camisetas\">Camisetas</a>"],
+          ["<a href=\"#regalar\">Hogar</a>", "<a href=\"#hogar\">Hogar</a>"],
+          ["href=\"#regalar\"", "href=\"#tienda\""]],
+ "extra": []}

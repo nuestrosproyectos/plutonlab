@@ -1,0 +1,53 @@
+/* Catálogo real de Plutón Lab — pieza común para las 3 demos.
+   Cada demo define sus colores con estas variables en su propio CSS:
+   --pc-bg --pc-card --pc-ink --pc-mute --pc-line --pc-accent --pc-accent-ink --pc-foto --pc-radius --pc-titulo */
+.pc{--pc-bg:#121212;--pc-card:#1c1c1c;--pc-ink:#f4f1ea;--pc-mute:#a9a49a;--pc-line:#2e2e2e;--pc-accent:#d4af37;--pc-accent-ink:#111;--pc-foto:#f3eee4;--pc-radius:16px;--pc-titulo:inherit;
+  background:var(--pc-bg);color:var(--pc-ink);padding:clamp(48px,8vw,96px) clamp(16px,4vw,48px);scroll-margin-top:70px}
+.pc *{box-sizing:border-box}
+.pc-wrap{max-width:1240px;margin:0 auto}
+.pc-eyebrow{color:var(--pc-accent);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;margin:0 0 8px}
+.pc h2{font-family:var(--pc-titulo);font-size:clamp(30px,5vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+.pc-sub{color:var(--pc-mute);max-width:60ch;margin:0 0 22px}
+.pc-tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:0 -2px 8px;scrollbar-width:none;position:sticky;top:var(--pc-tabs-top,64px);z-index:5;background:var(--pc-bg)}
+.pc-tabs::-webkit-scrollbar{display:none}
+.pc-tab{flex:0 0 auto;border:1px solid var(--pc-line);background:transparent;color:var(--pc-ink);border-radius:999px;padding:10px 16px;font:inherit;font-weight:600;font-size:15px;cursor:pointer;min-height:44px;transition:background .2s,color .2s,border-color .2s}
+.pc-tab span{opacity:.6;font-weight:500;margin-left:4px}
+.pc-tab[aria-selected=true]{background:var(--pc-accent);color:var(--pc-accent-ink);border-color:var(--pc-accent)}
+.pc-tab:focus-visible,.pc-sw:focus-visible,.pc-btn:focus-visible,.pc-dis:focus-visible{outline:3px solid var(--pc-accent);outline-offset:2px}
+.pc-panel[hidden]{display:none}
+.pc-intro{color:var(--pc-mute);max-width:70ch;margin:6px 0 18px}
+.pc-tipos{display:flex;flex-wrap:wrap;gap:6px;margin:-8px 0 18px}
+.pc-tipos b{font-weight:600;font-size:13px;border:1px dashed var(--pc-line);border-radius:999px;padding:4px 10px;color:var(--pc-mute)}
+.pc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:720px){.pc-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(min-width:1080px){.pc-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+.pc-card{background:var(--pc-card);border:1px solid var(--pc-line);border-radius:var(--pc-radius);overflow:hidden;display:flex;flex-direction:column}
+.pc-fig{position:relative;margin:0;aspect-ratio:1;background:var(--pc-foto);overflow:hidden}
+.pc-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc-card:hover .pc-fig img{transform:scale(1.03)}
+.pc-tinte{position:absolute;inset:0;background:var(--c,#fff);mix-blend-mode:multiply;opacity:0;transition:opacity .35s ease,background-color .35s ease;
+  -webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;pointer-events:none;transform-origin:center}
+.pc-card:hover .pc-tinte{transform:scale(1.03);transition:opacity .35s ease,background-color .35s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc-tinte.on{opacity:1}
+.pc-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc .pc-nom{font-family:inherit;letter-spacing:0;font-weight:600;font-size:15px;line-height:1.25;margin:0}
+.pc-precio{font-weight:800;font-size:18px;margin:0}
+.pc-precio small{font-weight:500;font-size:12px;color:var(--pc-mute);margin-left:4px}
+.pc-sws{display:flex;flex-wrap:wrap;gap:6px}
+.pc-sw{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);background:var(--c);cursor:pointer;padding:0;position:relative}
+.pc-sw::after{content:"";position:absolute;inset:-9px}
+.pc-sw[aria-pressed=true]{box-shadow:0 0 0 2px var(--pc-card),0 0 0 4px var(--pc-accent)}
+.pc-col{font-size:12px;color:var(--pc-mute);min-height:1.2em;margin:-2px 0 0}
+.pc-tallas{font-size:12px;color:var(--pc-mute)}
+.pc-btn{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:calc(var(--pc-radius) - 4px);background:var(--pc-accent);color:var(--pc-accent-ink);font-weight:700;text-decoration:none;font-size:15px;border:0;cursor:pointer}
+.pc-btn:hover{filter:brightness(1.06)}
+/* Navidad: tarjeta grande con elección de diseño */
+.pc-nav{grid-column:1/-1;display:grid;gap:16px}
+@media(min-width:820px){.pc-nav{grid-template-columns:1fr 1fr}}
+.pc-navcard .pc-fig{aspect-ratio:1}
+.pc-diss{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pc-dis{padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--pc-foto);cursor:pointer;aspect-ratio:1}
+.pc-dis img{width:100%;height:100%;object-fit:cover;display:block}
+.pc-dis[aria-pressed=true]{border-color:var(--pc-accent)}
+.pc-nota{color:var(--pc-mute);font-size:13px;margin:22px 0 0}
+@media (prefers-reduced-motion:reduce){.pc *{transition:none!important}}
