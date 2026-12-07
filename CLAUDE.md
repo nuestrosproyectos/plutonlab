@@ -18,9 +18,12 @@ en Wix. WhatsApp +34 672 856 915. Redes @plutonlab.es (Instagram, TikTok, Facebo
   vigia-competencia-pluton, critico-tienda-pluton.
 
 ## Reglas
-- Copias: la carpeta tiene historial de versiones (git, solo local). Tras cada cambio terminado, guardar copia
-  con `git add -A` y `git commit` con un mensaje en español que diga qué cambió, y después `git push` al repositorio
-  privado de Juan (github.com/nuestrosproyectos/plutonlab-tienda, aprobado por Juan el 7-dic-2026). Nunca hacerlo público.
+- Copias: la carpeta tiene historial de versiones (git). Tras cada cambio terminado, guardar copia con `git add -A`
+  y `git commit` con un mensaje en español que diga qué cambió, y después `git push` al repositorio PÚBLICO de Juan
+  github.com/nuestrosproyectos/plutonlab (lo pidió público el 7-dic-2026). El privado `plutonlab-tienda` (remoto
+  «privado») queda solo de reserva. ANTES de cada copia, `git grep` para que no entre la dirección .myshopify.com
+  de la tienda de prueba (mientras no esté guardada, da acceso a cambiarla y quedársela), ni tokens, enlaces de
+  vista previa o de «guardar tienda», claves, contraseñas ni datos personales de Juan; si aparece, sustituirlo.
 - Comprobar en navegador real antes de afirmar que algo falla o funciona.
 - Nada de marcas ajenas (One Piece, Disney, Grinch, Flork…).
 - Los productos personalizados no tienen derecho de desistimiento (art. 103.c TRLGDCU), pero sí garantía
