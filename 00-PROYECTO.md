@@ -61,3 +61,9 @@ Pendiente: que Juan lo lea y elija plataforma (recomendada: Shopify con tema a m
 - **Tienda de prueba Shopify** creada con el conector (España, EUR, tema «Base» de Shopify). Hay que cambiar la zona horaria a Madrid.
   La tienda antigua conectada a la cuenta de Shopify de Juan está bloqueada por facturación: no se toca.
 - **Pendiente de Juan:** aprobar la tabla de precios (`informe/precios.html`) y darnos coste real de camiseta, botella, taza 3D, tinta y envío.
+
+## En pausa (9-dic-2026, a petición de Juan)
+Tienda guardada en la cuenta de Juan, en español, hora de Madrid, «12,95 €», aviso de cookies en barra abajo,
+portada nueva (crítico 7,5/10). Al retomar, por este orden: 1) datos legales de Juan (titular, NIF, domicilio,
+correo; lista en `propuestas/legal-informe.md`), 2) elegir plan (lo hace Juan), 3) pagos en modo prueba y compra
+de prueba, 4) velocidad («Iniciar sesión con Shop»), 5) dominio plutonlab.es solo con OK. Detalle en `medicion/registro.md`.
